@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giza Zoo — Explore The Wild</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#home" class="brand-logo">GIZA ZOO</a>
+
+      <button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li class="nav-anim"><a href="#home" class="nav-link active">Home</a></li>
+
+        <li class="nav-item dropdown nav-anim">
+          <button type="button" class="dropdown-trigger" aria-expanded="false">
+            Animals
+          </button>
+          <ul class="dropdown-menu">
+            <li><a href="#archive">African Lion</a></li>
+            <li><a href="#archive">Giraffe</a></li>
+            <li><a href="#archive">Hippopotamus</a></li>
+            <li><a href="#archive">Nile Crocodile</a></li>
+            <li><a href="#archive">Chimpanzee</a></li>
+            <li><a href="#archive">Nubian Ibex</a></li>
+            <li><a href="#archive">Fennec Fox</a></li>
+            <li><a href="#archive">Greater Flamingo</a></li>
+            <li><a href="#archive">Plains Zebra</a></li>
+            <li><a href="#archive">African Elephant</a></li>
+            <li class="dropdown-footer">
+              <a href="#archive" class="view-all-link">
+                VIEW ALL ANIMALS <span class="arrow">→</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-anim"><a href="#habitats" class="nav-link">Habitats</a></li>
+        <li class="nav-anim"><a href="#conservation" class="nav-link">Conservation</a></li>
+        <li class="nav-anim"><a href="#experience" class="nav-link">Experience</a></li>
+
+        <li class="mobile-cta-item">
+          <a href="#experience" class="btn-vr">VR Experience</a>
+        </li>
+      </ul>
+
+      <a href="#experience" class="btn-vr desktop-cta">VR Experience</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <img src="img/Group 1.svg" alt="Giza Zoo" class="hero-image">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-grid-lines" aria-hidden="true">
+      <div class="v-line"></div>
+      <div class="h-line">
+        <span class="dot dot-1"></span>
+        <span class="dot dot-2"></span>
+      </div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-left">
+        <p class="hero-subtitle">
+          A living collection on the west bank of<br>
+          the Nile. Built for explorers.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <h1 class="hero-title">
+          <span class="line-wrap"><span class="line-inner">EXPLORE</span></span>
+          <span class="line-wrap"><span class="line-inner">THE WILD</span></span>
+        </h1>
+      </div>
+    </div>
+
+    <button type="button" class="scroll-circle-btn" aria-label="Scroll down">
+      <svg class="rotating-text" viewBox="0 0 120 120">
+        <defs>
+          <path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+        </defs>
+        <text>
+          <textPath href="#circlePath" startOffset="0%">
+            SCROLL TO EXPLORE • GIZA ZOO •
+          </textPath>
+        </text>
+      </svg>
+      <span class="scroll-arrow">↓</span>
+    </button>
+  </section>
+
+<section class="archive-section" id="archive">
+  <div class="container">
+    <div class="archive-top">
+      <span class="eyebrow archive-anim">NATURE FILE</span>
+      <p class="archive-intro archive-anim">
+        Giza Zoo opened its gates on 1 March 1891, originally established as the Khedivial menagerie. Spanning 80 feddans in the heart of Giza, it stands as one of the Middle East and Africa's oldest zoological institutions and a living sanctuary of natural heritage.
+      </p>
+    </div>
+
+    <div class="archive-grid">
+      <div class="archive-content">
+        <h2 class="section-heading">
+          <span class="heading-line"><span class="heading-inner">A LIVING</span></span>
+          <span class="heading-line"><span class="heading-inner">ARCHIVE</span></span>
+        </h2>
+        <p class="archive-desc archive-anim">
+          135 years of keepers, gardeners and visitors have shaped this place — and we are still learning from it.
+        </p>
+        <a href="#conservation" class="story-btn archive-anim">
+          <span class="story-text">READ OUR STORY</span>
+          <span class="story-arrow">→</span>
+        </a>
+      </div>
+
+      <div class="archive-media">
+        <div class="img-frame">
+          <img src="img/Rectangle 4.png" alt="Plains Zebra at Giza Zoo" class="archive-img">
+        </div>
+        <span class="media-caption archive-anim">FIG. 01 — PLAINS ZEBRA, EAST SAVANNAH</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
