@@ -1557,7 +1557,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const quietTargets = [
-    '.archive-media .img-frame',
     '.np-thumb',
     '.conservation-media',
     '.fn-collage-card'
