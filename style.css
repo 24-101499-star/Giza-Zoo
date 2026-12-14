@@ -3771,3 +3771,7 @@ a.ft-plan-link.is-soon,
 a.view-all-link.is-soon {
   opacity: 0.4;
 }
+
+.lh-page img[data-focus="top"] {
+  object-position: center top;
+}
