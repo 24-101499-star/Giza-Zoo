@@ -10,53 +10,64 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header class="site-header">
     <nav class="navbar" aria-label="Main Navigation">
-      <a href="#home" class="brand-logo">GIZA ZOO</a>
+      <a href="index.html" class="brand-logo">GIZA ZOO</a>
 
-      <button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+      <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <ul class="nav-links">
-        <li class="nav-anim"><a href="#home" class="nav-link active">Home</a></li>
+      <ul class="nav-links" id="navLinksList">
+        <li class="nav-anim">
+          <a href="index.html" class="nav-link active" data-page="home">Home</a>
+        </li>
 
         <li class="nav-item dropdown nav-anim">
-          <button type="button" class="dropdown-trigger" aria-expanded="false">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" data-page="animals">
             Animals
+            <span class="chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="dropdown-menu">
-            <li><a href="#archive">African Lion</a></li>
-            <li><a href="#archive">Giraffe</a></li>
-            <li><a href="#archive">Hippopotamus</a></li>
-            <li><a href="#archive">Nile Crocodile</a></li>
-            <li><a href="#archive">Chimpanzee</a></li>
-            <li><a href="#archive">Nubian Ibex</a></li>
-            <li><a href="#archive">Fennec Fox</a></li>
-            <li><a href="#archive">Greater Flamingo</a></li>
-            <li><a href="#archive">Plains Zebra</a></li>
-            <li><a href="#archive">African Elephant</a></li>
+            <li><a href="animals.html#lion">African Lion</a></li>
+            <li><a href="animals.html#giraffe">Reticulated Giraffe</a></li>
+            <li><a href="animals.html#elephant">African Elephant</a></li>
+            <li><a href="animals.html#zebra">Plains Zebra</a></li>
+            <li><a href="animals.html#flamingo">Greater Flamingo</a></li>
+            <li><a href="animals.html#hippo">Hippopotamus</a></li>
+            <li><a href="animals.html#crocodile">Nile Crocodile</a></li>
             <li class="dropdown-footer">
-              <a href="#archive" class="view-all-link">
+              <a href="animals.html" class="view-all-link">
                 VIEW ALL ANIMALS <span class="arrow">→</span>
               </a>
             </li>
           </ul>
         </li>
 
-        <li class="nav-anim"><a href="#habitats" class="nav-link">Habitats</a></li>
-        <li class="nav-anim"><a href="#conservation" class="nav-link">Conservation</a></li>
-        <li class="nav-anim"><a href="#experience" class="nav-link">Experience</a></li>
+        <li class="nav-anim">
+          <a href="about.html" class="nav-link" data-page="about">About Us</a>
+        </li>
+
+        <li class="nav-anim">
+          <a href="experience.html" class="nav-link" data-page="experience">Experience</a>
+        </li>
+
+        <li class="nav-anim">
+          <a href="habitats.html" class="nav-link" data-page="habitats">Habitats</a>
+        </li>
+
+        <li class="nav-anim">
+          <a href="contact.html" class="nav-link" data-page="contact">Contact Us</a>
+        </li>
 
         <li class="mobile-cta-item">
-          <a href="#experience" class="btn-vr">VR Experience</a>
+          <a href="experience.html" class="btn-vr">VR Experience</a>
         </li>
       </ul>
 
-      <a href="#experience" class="btn-vr desktop-cta">VR Experience</a>
+      <a href="experience.html" class="btn-vr desktop-cta">VR Experience</a>
     </nav>
   </header>
 
@@ -103,39 +114,372 @@
     </button>
   </section>
 
-<section class="archive-section" id="archive">
-  <div class="container">
-    <div class="archive-top">
-      <span class="eyebrow archive-anim">NATURE FILE</span>
-      <p class="archive-intro archive-anim">
-        Giza Zoo opened its gates on 1 March 1891, originally established as the Khedivial menagerie. Spanning 80 feddans in the heart of Giza, it stands as one of the Middle East and Africa's oldest zoological institutions and a living sanctuary of natural heritage.
-      </p>
-    </div>
-
-    <div class="archive-grid">
-      <div class="archive-content">
-        <h2 class="section-heading">
-          <span class="heading-line"><span class="heading-inner">A LIVING</span></span>
-          <span class="heading-line"><span class="heading-inner">ARCHIVE</span></span>
-        </h2>
-        <p class="archive-desc archive-anim">
-          135 years of keepers, gardeners and visitors have shaped this place — and we are still learning from it.
+  <section class="archive-section" id="archive">
+    <div class="container">
+      <div class="archive-top">
+        <span class="eyebrow archive-anim">NATURE FILE</span>
+        <p class="archive-intro archive-anim">
+          Giza Zoo opened its gates on 1 March 1891, originally established as the Khedivial menagerie. Spanning 80 feddans in the heart of Giza, it stands as one of the Middle East and Africa's oldest zoological institutions and a living sanctuary of natural heritage.
         </p>
-        <a href="#conservation" class="story-btn archive-anim">
-          <span class="story-text">READ OUR STORY</span>
+      </div>
+
+      <div class="archive-grid">
+        <div class="archive-content">
+          <h2 class="section-heading">
+            <span class="heading-line"><span class="heading-inner">A LIVING</span></span>
+            <span class="heading-line"><span class="heading-inner">ARCHIVE</span></span>
+          </h2>
+          <p class="archive-desc archive-anim">
+            135 years of keepers, gardeners and visitors have shaped this place — and we are still learning from it.
+          </p>
+          <a href="#conservation" class="story-btn archive-anim">
+            <span class="story-text">READ OUR STORY</span>
+            <span class="story-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="archive-media">
+          <div class="img-frame">
+            <img src="img/Rectangle 4.jpeg" alt="Plains Zebra at Giza Zoo" class="archive-img" loading="lazy" decoding="async">
+          </div>
+          <span class="media-caption archive-anim">FIG. 01 — PLAINS ZEBRA, EAST SAVANNAH</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="numbers-section" id="numbers">
+    <div class="container">
+      <div class="numbers-top">
+        <span class="eyebrow numbers-anim">IN NUMBERS</span>
+        <p class="numbers-statement numbers-anim">
+          <span class="line-offset-1">A GARDEN OLDER THAN MOST OF</span><br>
+          <span class="line-offset-2">THE CITY AROUND IT, HOLDING A</span><br>
+          <span class="line-offset-3">COLLECTION THAT STILL GROWS</span><br>
+          <span class="line-offset-4">EVERY SEASON.</span>
+        </p>
+      </div>
+
+      <div class="numbers-grid">
+        <div class="number-card">
+          <span class="stat-num" data-target="1891" data-no-comma="true">1891</span>
+          <span class="stat-desc">The year the gates first opened</span>
+        </div>
+
+        <div class="number-card">
+          <span class="stat-num" data-target="112">112</span>
+          <span class="stat-desc">Feddans of historic garden in the heart of Giza</span>
+        </div>
+
+        <div class="number-card">
+          <span class="stat-num" data-target="186">186</span>
+          <span class="stat-desc">Species in the garden's care</span>
+        </div>
+
+        <div class="number-card">
+          <span class="stat-num" data-target="3000" data-suffix="+">3,000+</span>
+          <span class="stat-desc">Historic trees shading the garden</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="residents-section" id="residents">
+    <div class="container">
+      <div class="residents-header">
+        <span class="eyebrow res-anim">OUR RESIDENTS</span>
+
+        <h2 class="residents-title">
+          <span class="res-line"><span class="res-line-inner">MEET THE</span></span>
+          <span class="res-line"><span class="res-line-inner"><em>Residents</em></span></span>
+        </h2>
+
+        <a href="#habitats-editorial" class="story-btn res-anim">
+          <span class="story-text">ALL TEN ANIMALS</span>
           <span class="story-arrow">→</span>
         </a>
       </div>
 
-      <div class="archive-media">
-        <div class="img-frame">
-          <img src="img/Rectangle 4.png" alt="Plains Zebra at Giza Zoo" class="archive-img">
+      <div class="residents-dock" id="residentsDock">
+        <button type="button" class="dock-item size-sm" data-slot="0" aria-label="Plains Zebra">
+          <div class="dock-frame">
+            <img src="img/Rectangle 13.jpeg" alt="Plains Zebra" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">Plains Zebra</span>
+        </button>
+
+        <button type="button" class="dock-item size-md" data-slot="1" aria-label="Reticulated Giraffe">
+          <div class="dock-frame">
+            <img src="img/Rectangle 11.jpeg" alt="Reticulated Giraffe" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">Reticulated Giraffe</span>
+        </button>
+
+        <div class="dock-item size-lg is-center" data-slot="2" id="dockCenter">
+          <div class="dock-frame main-frame" id="resMainFrame">
+            <img src="img/Rectangle 10.jpeg" alt="African Lion" id="resMainImg" loading="lazy" decoding="async">
+          </div>
+          <div class="res-meta" id="resMeta">
+            <span class="res-tag" id="resMainTag">01 — SAVANNAH PLAINS</span>
+            <h3 class="res-name" id="resMainName">African Lion</h3>
+          </div>
         </div>
-        <span class="media-caption archive-anim">FIG. 01 — PLAINS ZEBRA, EAST SAVANNAH</span>
+
+        <button type="button" class="dock-item size-md" data-slot="3" aria-label="African Elephant">
+          <div class="dock-frame">
+            <img src="img/Rectangle 12.jpeg" alt="African Elephant" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">African Elephant</span>
+        </button>
+
+        <button type="button" class="dock-item size-sm" data-slot="4" aria-label="Greater Flamingo">
+          <div class="dock-frame">
+            <img src="img/Rectangle 14.jpeg" alt="Greater Flamingo" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">Greater Flamingo</span>
+        </button>
       </div>
     </div>
-  </div>
-</section>
+
+    <img src="img/Acacia Tree.png" alt="" class="res-tree tree-left" aria-hidden="true" loading="lazy" decoding="async">
+    <img src="img/Untitled.png" alt="" class="res-tree tree-right" aria-hidden="true" loading="lazy" decoding="async">
+  </section>
+
+  <section class="habitats-editorial-section" id="habitats-editorial">
+    <div class="habitats-ed-container">
+      <div class="habitats-ed-header">
+        <span class="habitats-ed-eyebrow">(02) HABITAT ARCHITECTURE & NARRATIVES</span>
+        <h2 class="habitats-ed-title">
+          <span class="hed-line"><span class="hed-line-inner">THE GARDEN IS</span></span>
+          <span class="hed-line"><span class="hed-line-inner">GROWING INTO</span></span>
+          <span class="hed-line"><span class="hed-line-inner">NEW HABITATS</span></span>
+        </h2>
+        <div class="habitats-ed-subcopy">
+          <p>We shape 112 feddans of living landscapes that connect visitors to wildlife through clear spatial storytelling and care.</p>
+          <p>Every enclosure pairs open natural terrain with 3D observation, AR scale, and immersive virtual exploration.</p>
+        </div>
+      </div>
+
+      <div class="habitats-ed-banner">
+        <video
+          id="habitatBannerVideo"
+          data-src="img/A.mp4"
+          poster="img/Habitat Image.jpg"
+          preload="none"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-label="Giza Zoo savannah habitat and historic acacia canopy"
+        ></video>
+      </div>
+
+      <div class="habitats-ed-block">
+        <span class="habitats-ed-label">HOW THE GARDEN UNFOLDS</span>
+
+        <div class="habitats-numbered-list" role="list">
+          <a href="habitats.html" class="habitats-num-item" data-hover-img="img/habitat-savanna-zebra.jpeg">
+            <div class="habitats-num-head">
+              <span class="habitats-num-index">01.</span>
+              <span class="habitats-num-title">OPEN HABITATS</span>
+            </div>
+            <div class="habitats-num-preview" aria-hidden="true">
+              <img src="img/habitat-savanna-zebra.jpeg" alt="Plains zebra in golden savanna" loading="lazy" decoding="async">
+            </div>
+          </a>
+
+          <a href="animals.html" class="habitats-num-item" data-hover-img="img/habitat-watering-elephant.jpeg">
+            <div class="habitats-num-head">
+              <span class="habitats-num-index">02.</span>
+              <span class="habitats-num-title">3D & AR SPECIES</span>
+            </div>
+            <div class="habitats-num-preview" aria-hidden="true">
+              <img src="img/habitat-watering-elephant.jpeg" alt="African elephant by watering hole" loading="lazy" decoding="async">
+            </div>
+          </a>
+
+          <a href="conservation.html" class="habitats-num-item" data-hover-img="img/habitat-mist-crane.jpeg">
+            <div class="habitats-num-head">
+              <span class="habitats-num-index">03.</span>
+              <span class="habitats-num-title">CONSERVATION</span>
+            </div>
+            <div class="habitats-num-preview" aria-hidden="true">
+              <img src="img/habitat-mist-crane.jpeg" alt="Wetland bird in misty water" loading="lazy" decoding="async">
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="habitats-ed-block field-notes-editorial">
+        <div class="fn-spread">
+          <div class="fn-left-stack">
+            <div class="fn-collage-card fn-card-top">
+              <img src="img/habitat-savanna-zebra.jpeg" alt="Plains zebra across golden savanna grass" loading="lazy" decoding="async">
+            </div>
+            <div class="fn-collage-card fn-card-bottom">
+              <img src="img/habitat-watering-elephant.jpeg" alt="African elephant near watering hole at golden hour" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <div class="fn-center-stage">
+            <span class="habitats-ed-label">VISUAL NARRATIVES</span>
+            <h3 class="fn-arc-heading" aria-label="Field Notes">
+              <span class="fn-arc-word fn-w1">FIELD</span>
+              <span class="fn-arc-word fn-w2">NOTES</span>
+            </h3>
+            <p class="fn-center-sub">
+              Habitat studies, keeper observations, and 3D/XR environments across Giza Zoo.
+            </p>
+          </div>
+
+          <div class="fn-right-column">
+            <div class="habitats-narratives-right">
+              <p class="habitats-narratives-desc">
+                A curated collection of habitat studies, animal stories, and 3D/XR environments — each crafted to capture wildlife in motion across Giza Zoo.
+              </p>
+              <a href="animals.html" class="habitats-pill-btn">
+                <span>VIEW ALL</span>
+                <span class="habitats-pill-icon" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="fn-collage-card fn-card-side">
+              <img src="img/habitat-mist-crane.jpeg" alt="Wetland bird standing in shallow golden mist" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <div class="habitats-three-grid">
+          <article class="h-grid-card">
+            <div class="h-grid-img">
+              <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in calm shallow wetland water" loading="lazy" decoding="async">
+            </div>
+            <span class="h-grid-meta">01 — 3D VIEWER</span>
+            <h4 class="h-grid-title">Turn a hippo in your hand</h4>
+            <a href="giraffe.html" class="h-grid-link">OPEN 3D VIEWER <span>→</span></a>
+          </article>
+
+          <article class="h-grid-card">
+            <div class="h-grid-img">
+              <img src="img/habitat-river-crocodile.jpeg" alt="Nile crocodile along sandy riverbank" loading="lazy" decoding="async">
+            </div>
+            <span class="h-grid-meta">02 — AUGMENTED REALITY</span>
+            <h4 class="h-grid-title">Ten animals, life-size, at home</h4>
+            <a href="animals.html" class="h-grid-link">VIEW IN YOUR SPACE <span>→</span></a>
+          </article>
+
+          <article class="h-grid-card">
+            <div class="h-grid-img">
+              <img src="img/habitat-mist-crane.jpeg" alt="Wetland bird along tranquil misty water" loading="lazy" decoding="async">
+            </div>
+            <span class="h-grid-meta">03 — VIRTUAL REALITY</span>
+            <h4 class="h-grid-title">Walk three habitats in VR</h4>
+            <a href="habitats.html" class="h-grid-link">ENTER VIRTUAL TOUR <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="conservation-section" id="conservation">
+    <div class="conservation-split">
+      <div class="conservation-media">
+        <img src="img/Conservation Image.png" alt="Young African elephant calf beside an adult in dry savannah grass" class="conservation-img" loading="lazy" decoding="async">
+      </div>
+
+      <div class="conservation-panel">
+        <div class="conservation-inner">
+          <span class="conservation-eyebrow">(03) CONSERVATION</span>
+
+          <h2 class="conservation-title">
+            <span class="c-line"><span class="c-line-inner">PROTECT WHAT</span></span>
+            <span class="c-line"><span class="c-line-inner">REMAINS</span></span>
+          </h2>
+
+          <p class="conservation-desc">
+            As the garden is renovated, keepers, vets and gardeners are working toward modern welfare standards — better space, better shade, better care.
+          </p>
+
+          <a href="conservation.html" class="conservation-link">
+            <span class="conservation-link-text">OUR CONSERVATION WORK</span>
+            <span class="conservation-plus" aria-hidden="true">+</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="visit">
+    <div class="ft-wrap">
+      <div class="ft-top">
+        <span class="ft-eyebrow">(05) VISIT THE GARDEN</span>
+        <p class="ft-copy-note">© 2026 GIZA ZOO — CONCEPT PROTOTYPE · PHOTOS VIA UNSPLASH</p>
+      </div>
+
+      <div class="ft-hero-row">
+        <h2 class="ft-headline">
+          <span class="ft-line"><span class="ft-line-inner">COME SLOWLY.</span></span>
+          <span class="ft-line"><span class="ft-line-inner">STAY LONG.</span></span>
+        </h2>
+
+        <div class="ft-visit-box">
+          <p class="ft-visit-text">
+            Giza, on the west bank of the Nile. The garden is being renovated in stages — please check opening times before you travel.
+          </p>
+          <a href="contact.html" class="ft-plan-link">
+            <span>PLAN YOUR VISIT</span>
+            <span class="ft-plan-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ft-cols">
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPLORE</h3>
+          <ul class="ft-list">
+            <li><a href="animals.html">Animals</a></li>
+            <li><a href="habitats.html">Habitats & VR</a></li>
+            <li><a href="conservation.html">Conservation</a></li>
+            <li><a href="#archive">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPERIENCES</h3>
+          <ul class="ft-list">
+            <li><a href="giraffe.html">3D Viewer</a></li>
+            <li><a href="animals.html">AR — View in your space</a></li>
+            <li><a href="habitats.html">VR Habitat Tours</a></li>
+            <li><a href="experience.html">Ambient Sound</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">VISIT</h3>
+          <ul class="ft-list">
+            <li><a href="contact.html#hours">Opening hours</a></li>
+            <li><a href="contact.html#directions">Getting here</a></li>
+            <li><a href="contact.html#accessibility">Accessibility</a></li>
+            <li><a href="conservation.html#updates">Renovation updates</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">FOLLOW</h3>
+          <ul class="ft-list">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="contact.html#letters">Letters from the garden</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ft-wordmark-wrap" aria-hidden="true">
+        <div class="ft-wordmark">GIZA ZOO</div>
+      </div>
+    </div>
+  </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
