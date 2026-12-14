@@ -3775,3 +3775,39 @@ a.view-all-link.is-soon {
 .lh-page img[data-focus="top"] {
   object-position: center top;
 }
+
+@media (max-width: 767px) {
+  #lh-sec .lh-bot-left,
+  #lh-sec .lh-bot-right {
+    position: static;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #lh-sec .lh-bot-left {
+    justify-content: flex-start;
+    margin-top: 6px;
+  }
+
+  #lh-sec .lh-bot-right {
+    justify-content: flex-end;
+    margin-top: 2px;
+  }
+
+  #lh-sec .lh-m-card {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+
+  #lh-sec .lh-bot-left .lh-ar-cta {
+    flex: 1 1 100%;
+    align-self: stretch;
+  }
+
+  .lh-sec {
+    padding-bottom: 30px;
+  }
+}
