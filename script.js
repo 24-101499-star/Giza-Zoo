@@ -1502,11 +1502,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  const lxSec = document.getElementById('lh-sec');
+  const lxSpecies = (lxSec && lxSec.dataset.species) || 'AFRICAN LION';
+
   const marks = [
-    ['lh-sec', '01', 'AFRICAN LION'],
+    ['lh-sec', '01', lxSpecies],
     ['archive', '02', 'SPECIES FILE'],
     ['numbers', '03', 'IN NUMBERS'],
-    ['residents', '04', 'THE PRIDE'],
+    ['residents', '04', 'OUR RESIDENTS'],
     ['habitats-editorial', '05', 'HABITAT'],
     ['conservation', '06', 'CONSERVATION'],
     ['visit', '07', 'VISIT']
@@ -1516,7 +1519,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const hud = document.createElement('div');
     hud.className = 'lx-hud';
     hud.setAttribute('aria-hidden', 'true');
-    hud.innerHTML = '<span class="lx-hud-no">01</span><span class="lx-hud-sep"></span><span class="lx-hud-name">AFRICAN LION</span>';
+    hud.innerHTML = '<span class="lx-hud-no">01</span><span class="lx-hud-sep"></span><span class="lx-hud-name">' + lxSpecies + '</span>';
     document.body.appendChild(hud);
 
     const hudNo = hud.querySelector('.lx-hud-no');
