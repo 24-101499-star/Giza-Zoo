@@ -1315,7 +1315,11 @@ document.addEventListener('DOMContentLoaded', () => {
       lhMv.activateAR();
       return;
     }
-    if (lhArHref) window.location.href = lhArHref;
+    if (lhArHref) {
+      window.location.href = lhArHref;
+      return;
+    }
+    if (lhMv) lhMv.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   function lhOpenArModal() {
