@@ -3708,3 +3708,40 @@ body.lh-ar-open {
     display: none;
   }
 }
+.lh-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+  animation: lh-float 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+.lh-photo.is-still {
+  animation-play-state: paused;
+}
+
+@keyframes lh-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+.lh-aud-box.is-off {
+  display: none;
+}
+
+#resMainFrame.is-linked {
+  cursor: pointer;
+}
+
+#resMainFrame.is-linked:focus-visible {
+  outline: 2px solid var(--text-light);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lh-photo {
+    animation: none;
+  }
+}

@@ -361,7 +361,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const residentsData = document.getElementById('lh-sec')
+  const dockHost = document.getElementById('residentsDock');
+  let dockFromDom = null;
+
+  if (dockHost && dockHost.dataset.residents) {
+    try {
+      const parsed = JSON.parse(dockHost.dataset.residents);
+      if (Array.isArray(parsed) && parsed.length) dockFromDom = parsed;
+    } catch (err) {
+      dockFromDom = null;
+    }
+  }
+
+  const residentsData = dockFromDom || (document.getElementById('lh-sec')
     ? [
         { name: 'Lioness', tag: '02 — PRIDE FEMALE', img: 'img/lion-lioness.jpg' },
         { name: 'Young Male', tag: '03 — SUB-ADULT', img: 'img/lion-male-stride.jpg' },
@@ -375,7 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { name: 'African Lion', tag: '01 — SAVANNAH PLAINS', img: 'img/Rectangle 10.jpeg' },
         { name: 'African Elephant', tag: '04 — RIVER BASIN', img: 'img/Rectangle 12.jpeg' },
         { name: 'Greater Flamingo', tag: '05 — NILE WETLANDS', img: 'img/Rectangle 14.jpeg' }
-      ];
+      ]);
 
   let dockOrder = [0, 1, 2, 3, 4];
   let isDockAnimating = false;
@@ -427,6 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
       imgEl.alt = data.name;
       btn.setAttribute('aria-label', data.name);
       if (labelEl) labelEl.textContent = data.name;
+      if (data.href) btn.dataset.href = data.href;
     });
 
     gsap.to([resMainImg, resMeta], {
@@ -437,6 +450,7 @@ document.addEventListener('DOMContentLoaded', () => {
       onComplete: () => {
         resMainImg.src = centerData.img;
         resMainImg.alt = centerData.name;
+        if (centerData.href && resMainFrame) resMainFrame.dataset.href = centerData.href;
         resMainTag.textContent = centerData.tag;
         resMainName.textContent = centerData.name;
 
@@ -1230,6 +1244,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (lhAudio) {
     lhAudio.addEventListener('error', () => {
       forceSynth = true;
+      if (lhSec.dataset.audioOptional === 'true' && lhAudBox) {
+        lhAudBox.classList.add('is-off');
+      }
     });
 
     lhAudio.addEventListener('loadedmetadata', () => {
@@ -1380,9 +1397,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  if (lhJumpBtn && lhMv) {
+  const lhStage = lhMv || document.getElementById('lh-photo') || document.getElementById('lh-3d');
+
+  if (lhJumpBtn && lhStage) {
     lhJumpBtn.addEventListener('click', () => {
-      lhMv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      lhStage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
+
+  if (!lhMv && lhOrbBtn && lhStage) {
+    lhOrbBtn.addEventListener('click', () => {
+      const still = lhStage.classList.toggle('is-still');
+      if (lhOrbLbl) lhOrbLbl.textContent = still ? 'STOP' : '360°';
     });
   }
 
@@ -1649,4 +1675,34 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
+})();
+
+(() => {
+  const host = document.getElementById('residentsDock');
+  if (!host || !host.dataset.residents) return;
+
+  const go = (el) => {
+    const href = el && el.dataset && el.dataset.href;
+    if (href) window.location.href = href;
+  };
+
+  const frame = document.getElementById('resMainFrame');
+  if (frame) {
+    frame.classList.add('is-linked');
+    frame.setAttribute('role', 'link');
+    frame.setAttribute('tabindex', '0');
+    frame.addEventListener('click', () => go(frame));
+    frame.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        go(frame);
+      }
+    });
+  }
+
+  const meta = document.getElementById('resMeta');
+  if (meta && frame) {
+    meta.style.cursor = 'pointer';
+    meta.addEventListener('click', () => go(frame));
+  }
 })();

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hippopotamus — Giza Zoo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="lh-page">
+  <header class="site-header lh-hdr">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">GIZA ZOO</a>
+
+      <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinksList">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinksList">
+        <li class="nav-anim">
+          <a href="index.html" class="nav-link" data-page="home">Home</a>
+        </li>
+
+        <li class="nav-item dropdown nav-anim active">
+          <button type="button" class="dropdown-trigger active" aria-expanded="false" aria-haspopup="true" aria-controls="animalsMenu" data-page="animals">
+            Animals
+            <span class="chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu" id="animalsMenu">
+                        <li><a href="lion.html">African Lion</a></li>
+            <li><a href="giraffe.html">Reticulated Giraffe</a></li>
+            <li><a href="elephant.html">African Elephant</a></li>
+            <li><a href="zebra.html">Plains Zebra</a></li>
+            <li><a href="flamingo.html">Greater Flamingo</a></li>
+            <li><a href="hippo.html" class="active">Hippopotamus</a></li>
+            <li><a href="crocodile.html">Nile Crocodile</a></li>
+            <li><a href="animals.html#giraffe">Reticulated Giraffe</a></li>
+            <li><a href="animals.html#elephant">African Elephant</a></li>
+            <li><a href="animals.html#zebra">Plains Zebra</a></li>
+            <li><a href="animals.html#flamingo">Greater Flamingo</a></li>
+            <li><a href="animals.html#hippo">Hippopotamus</a></li>
+            <li><a href="animals.html#crocodile">Nile Crocodile</a></li>
+            <li class="dropdown-footer">
+              <a href="animals.html" class="view-all-link">
+                VIEW ALL ANIMALS <span class="arrow">→</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-anim">
+          <a href="about.html" class="nav-link" data-page="about">About Us</a>
+        </li>
+
+        <li class="nav-anim">
+          <a href="experience.html" class="nav-link" data-page="experience">Experience</a>
+        </li>
+
+        <li class="nav-anim">
+          <a href="habitats.html" class="nav-link" data-page="habitats">Habitats</a>
+        </li>
+
+        <li class="nav-anim">
+          <a href="contact.html" class="nav-link" data-page="contact">Contact Us</a>
+        </li>
+
+        <li class="mobile-cta-item">
+          <a href="experience.html" class="btn-vr">VR Experience</a>
+        </li>
+      </ul>
+
+      <a href="experience.html" class="btn-vr desktop-cta">VR Experience</a>
+    </nav>
+  </header>
+
+  <section class="lh-sec" id="lh-sec" data-species="HIPPOPOTAMUS" data-sci="HIPPOPOTAMUS AMPHIBIUS" data-sub="Nile river range, pod structure & submerged acoustics." data-bg="img/habitat-wetland-hippo.jpeg" data-model="" data-audio="img/hippo-grunt.mp3" data-audio-optional="true" data-badge="360° • GRUNT • HIPPOPOTAMUS •">
+    <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in calm shallow wetland water" class="lh-bg" id="lh-bg">
+    <div class="lh-ov"></div>
+
+    <div class="lh-top-row">
+      <div class="lh-top-left">
+        <h1 class="lh-h-ttl" id="lh-h-ttl">HIPPO<br>POTAMUS</h1>
+        <p class="lh-h-sub" id="lh-h-sub">Nile river range, pod structure & submerged acoustics.</p>
+        <button type="button" class="lh-arr-btn" id="lh-jump-btn" aria-label="Scroll to the hippopotamus">↗</button>
+      </div>
+
+      <aside class="lh-aud-box" aria-label="Hippopotamus Audio">
+        <div class="lh-aud-top">
+          <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus" class="lh-aud-thumb" id="lh-aud-thumb">
+          <div>
+            <div class="lh-aud-name" id="lh-aud-name">Hippopotamus</div>
+            <div class="lh-aud-desc">Deep grunt carried through water and air at once.</div>
+            <span class="lh-aud-pill">HIPPOPOTAMUS AMPHIBIUS</span>
+          </div>
+        </div>
+        <div class="lh-aud-lbl">Audio detection</div>
+        <div class="lh-aud-ctrl">
+          <button type="button" class="lh-snd-btn" id="lh-snd-btn" aria-label="Play or pause the hippopotamus recording">▶</button>
+          <div class="lh-wave" id="lh-wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <span class="lh-aud-time" id="lh-aud-time">00:00</span>
+        </div>
+        <audio id="lh-audio" src="img/hippo-grunt.mp3" preload="metadata"></audio>
+      </aside>
+    </div>
+
+    <div class="lh-3d" id="lh-3d">
+      <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus resting in shallow water" class="lh-photo" id="lh-photo" loading="lazy" decoding="async">
+    </div>
+
+    <aside class="lh-bot-left" aria-label="Species Metrics">
+      <div class="lh-m-card">
+        <span class="lh-m-cap">FULL WEIGHT</span>
+        <strong class="lh-m-val">1.5 T</strong>
+      </div>
+      <div class="lh-m-card">
+        <span class="lh-m-cap">LAND SPEED</span>
+        <strong class="lh-m-val">30 KM/H</strong>
+      </div>
+    </aside>
+
+    <div class="lh-bot-right">
+      <p class="lh-quote">"It spends the day in water it cannot swim in, and the night walking farther than you would believe."</p>
+      <button type="button" class="lh-orb" id="lh-orb-btn" aria-label="Toggle rotation">
+        <svg class="lh-orb-svg" viewBox="0 0 120 120">
+          <defs>
+            <path id="lhCirclePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+          </defs>
+          <text>
+            <textPath href="#lhCirclePath" startOffset="0%" id="lh-orb-txt">
+              360° • GRUNT • HIPPOPOTAMUS •
+            </textPath>
+          </text>
+        </svg>
+        <span class="lh-orb-lbl">360°</span>
+      </button>
+    </div>
+  </section>
+
+
+ 
+  <section class="archive-section" id="archive">
+    <div class="container">
+      <div class="archive-top">
+        <span class="eyebrow archive-anim">SPECIES FILE</span>
+        <p class="archive-intro archive-anim">
+          A hippo cannot swim. It walks and pushes along the riverbed, surfacing to breathe without ever waking. By day it holds the pod together in the shallows; by night it comes ashore alone and grazes for kilometres. Its closest living relatives are whales.
+        </p>
+      </div>
+
+      <div class="archive-grid">
+        <div class="archive-content">
+          <h2 class="section-heading">
+            <span class="heading-line"><span class="heading-inner">HIPPOPOTAMUS</span></span>
+            <span class="heading-line"><span class="heading-inner">AMPHIBIUS</span></span>
+          </h2>
+          <p class="archive-desc archive-anim">
+            Listed as Vulnerable on the IUCN Red List. Between 115,000 and 130,000 remain, pressed by drought and the loss of permanent water.
+          </p>
+          <a href="#conservation" class="story-btn archive-anim">
+            <span class="story-text">WHY IT MATTERS</span>
+            <span class="story-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="archive-media">
+          <div class="img-frame">
+            <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in shallow water at Giza Zoo" class="archive-img" loading="lazy" decoding="async">
+          </div>
+          <span class="media-caption archive-anim">FIG. 01 — ADULT, NILE RIVER BASIN</span>
+        </div>
+      </div>
+    </div>
+  </section>  
+  <section class="numbers-section" id="numbers">
+    <div class="container">
+      <div class="numbers-top">
+        <span class="eyebrow numbers-anim">IN NUMBERS</span>
+        <p class="numbers-statement numbers-anim" id="numbersStatement">
+          An animal that cannot swim, sweats its own sunscreen, and still outruns you on
+          <em class="ns-grow">land<span class="ns-grow-line" aria-hidden="true"></span></em>
+          without trying.
+        </p>
+      </div>
+
+      <div class="numbers-grid">
+        <div class="numbers-panel">
+          <div class="np-head">
+            <h3 class="np-title">What the keepers record about our hippos</h3>
+            <div class="np-thumb">
+              <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in calm shallow water" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <div class="np-body">
+            <p class="np-intro">
+              These are the working ranges our keepers use for adult hippopotamus — weights taken at the annual check, dive times and land speeds drawn from field research along the Luangwa and the Nile.
+            </p>
+
+            <div class="np-rows">
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="1500" data-no-comma="true">1500</span>
+                </span>
+                <span class="stat-desc">Kilograms at full adult weight; bulls run heavier than cows</span>
+              </div>
+
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="30" data-no-comma="true">30</span>
+                  <span class="np-unit">KM/H</span>
+                </span>
+                <span class="stat-desc">Land speed over short distances, on legs that look far too short</span>
+              </div>
+
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="150" data-no-comma="true">150</span>
+                  <span class="np-unit">Degrees</span>
+                </span>
+                <span class="stat-desc">How wide the jaw opens — the widest gape of any land mammal</span>
+              </div>
+
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="16" data-no-comma="true">16</span>
+                  <span class="np-unit">Hours</span>
+                </span>
+                <span class="stat-desc">Spent in water each day, surfacing to breathe without ever waking</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="np-foot">
+            <span>HIPPOPOTAMUS AMPHIBIUS — VULNERABLE (IUCN)</span>
+            <span>30.0254° N, 31.2134° E</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="residents-section" id="residents">
+    <div class="container">
+      <div class="residents-header">
+        <span class="eyebrow res-anim">OUR RESIDENTS</span>
+
+        <h2 class="residents-title">
+          <span class="res-line"><span class="res-line-inner">MEET THE</span></span>
+          <span class="res-line"><span class="res-line-inner"><em>Residents</em></span></span>
+        </h2>
+
+        <a href="#habitats-editorial" class="story-btn res-anim">
+          <span class="story-text">ALL SEVEN ANIMALS</span>
+          <span class="story-arrow">→</span>
+        </a>
+      </div>
+
+      <div class="residents-dock" id="residentsDock" data-residents='[{"name":"Plains Zebra","tag":"04 — EAST SAVANNAH","img":"img/Rectangle 13.jpeg","href":"zebra.html"},{"name":"Greater Flamingo","tag":"05 — NILE WETLANDS","img":"img/Rectangle 14.jpeg","href":"flamingo.html"},{"name":"Hippopotamus","tag":"06 — RIVER POOL","img":"img/habitat-wetland-hippo.jpeg","href":"hippo.html"},{"name":"Nile Crocodile","tag":"07 — RIVER BANK","img":"img/habitat-river-crocodile.jpeg","href":"crocodile.html"},{"name":"African Lion","tag":"01 — SAVANNAH PLAINS","img":"img/Rectangle 10.jpeg","href":"lion.html"}]'>
+        <button type="button" class="dock-item size-sm" data-slot="0" aria-label="Plains Zebra">
+          <div class="dock-frame">
+            <img src="img/Rectangle 13.jpeg" alt="Plains Zebra" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">Plains Zebra</span>
+        </button>
+
+        <button type="button" class="dock-item size-md" data-slot="1" aria-label="Greater Flamingo">
+          <div class="dock-frame">
+            <img src="img/Rectangle 14.jpeg" alt="Greater Flamingo" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">Greater Flamingo</span>
+        </button>
+
+        <div class="dock-item size-lg is-center" data-slot="2" id="dockCenter">
+          <div class="dock-frame main-frame" id="resMainFrame">
+            <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus" id="resMainImg" loading="lazy" decoding="async">
+          </div>
+          <div class="res-meta" id="resMeta">
+            <span class="res-tag" id="resMainTag">06 — RIVER POOL</span>
+            <h3 class="res-name" id="resMainName">Hippopotamus</h3>
+          </div>
+        </div>
+
+        <button type="button" class="dock-item size-md" data-slot="3" aria-label="Nile Crocodile">
+          <div class="dock-frame">
+            <img src="img/habitat-river-crocodile.jpeg" alt="Nile Crocodile" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">Nile Crocodile</span>
+        </button>
+
+        <button type="button" class="dock-item size-sm" data-slot="4" aria-label="African Lion">
+          <div class="dock-frame">
+            <img src="img/Rectangle 10.jpeg" alt="African Lion" loading="lazy" decoding="async">
+          </div>
+          <span class="dock-hover-name">African Lion</span>
+        </button>
+      </div>
+    </div>
+
+    <img src="img/Acacia Tree.png" alt="" class="res-tree tree-left" aria-hidden="true" loading="lazy" decoding="async">
+    <img src="img/Untitled.png" alt="" class="res-tree tree-right" aria-hidden="true" loading="lazy" decoding="async">
+  </section>
+
+  <section class="habitats-editorial-section" id="habitats-editorial">
+    <div class="habitats-ed-container">
+      <div class="habitats-ed-header">
+        <span class="habitats-ed-eyebrow">(02) WHERE THE HIPPO LIVES</span>
+        <h2 class="habitats-ed-title">
+          <span class="hed-line"><span class="hed-line-inner">HIPPOS LIVE</span></span>
+          <span class="hed-line"><span class="hed-line-inner">BETWEEN THE WATER</span></span>
+          <span class="hed-line"><span class="hed-line-inner">AND THE GRASS</span></span>
+        </h2>
+        <div class="habitats-ed-subcopy">
+          <p>They need permanent water deep enough to submerge in, gently shelving banks they can walk out of, and grazing within a few kilometres of the pool.</p>
+          <p>Our enclosure follows the same logic — a deep pool with a graded exit, shaded shallows, and night grazing laid out away from the viewing side.</p>
+        </div>
+      </div>
+
+      <div class="habitats-ed-banner">
+        <video
+          id="habitatBannerVideo"
+          data-src="img/A.mp4"
+          poster="img/habitat-wetland-hippo.jpeg"
+          preload="none"
+          playsinline
+          aria-label="Calm shallow water at the hippo pool"
+        ></video>
+        <button type="button" class="ed-video-play" id="edVideoPlay" aria-label="Play the lion film">
+          <span class="ed-video-play-icon" aria-hidden="true">&#9654;</span>
+          <span class="ed-video-play-label">PLAY THE FILM</span>
+        </button>
+      </div>
+
+      <div class="habitats-ed-block">
+        <span class="habitats-ed-label">WHERE THEY RANGE</span>
+
+        <div class="habitats-numbered-list" role="list">
+          <a href="habitats.html" class="habitats-num-item" data-hover-img="img/habitat-wetland-hippo.jpeg">
+            <div class="habitats-num-head">
+              <span class="habitats-num-index">01.</span>
+              <span class="habitats-num-title">PERMANENT WATER</span>
+            </div>
+            <div class="habitats-num-preview" aria-hidden="true">
+              <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in shallow water" loading="lazy" decoding="async">
+            </div>
+          </a>
+
+          <a href="habitats.html" class="habitats-num-item" data-hover-img="img/habitat-savanna-zebra.jpeg">
+            <div class="habitats-num-head">
+              <span class="habitats-num-index">02.</span>
+              <span class="habitats-num-title">NIGHT GRAZING</span>
+            </div>
+            <div class="habitats-num-preview" aria-hidden="true">
+              <img src="img/habitat-savanna-zebra.jpeg" alt="Open grassland at dusk" loading="lazy" decoding="async">
+            </div>
+          </a>
+
+          <a href="conservation.html" class="habitats-num-item" data-hover-img="img/habitat-river-crocodile.jpeg">
+            <div class="habitats-num-head">
+              <span class="habitats-num-index">03.</span>
+              <span class="habitats-num-title">OUR POOL</span>
+            </div>
+            <div class="habitats-num-preview" aria-hidden="true">
+              <img src="img/habitat-river-crocodile.jpeg" alt="River bank at the water section" loading="lazy" decoding="async">
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="habitats-ed-block field-notes-editorial">
+        <div class="fn-spread">
+          <div class="fn-left-stack">
+            <div class="fn-collage-card fn-card-top">
+              <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in calm water" loading="lazy" decoding="async">
+            </div>
+            <div class="fn-collage-card fn-card-bottom">
+              <img src="img/habitat-river-crocodile.jpeg" alt="Sandy river bank" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <div class="fn-center-stage">
+            <span class="habitats-ed-label">VISUAL NARRATIVES</span>
+            <h3 class="fn-arc-heading" aria-label="Field Notes">
+              <span class="fn-arc-word fn-w1">FIELD</span>
+              <span class="fn-arc-word fn-w2">NOTES</span>
+            </h3>
+            <p class="fn-center-sub">
+              Keeper observations, pod structure and water quality records from the river section.
+            </p>
+          </div>
+
+          <div class="fn-right-column">
+            <div class="habitats-narratives-right">
+              <p class="habitats-narratives-desc">
+                Daily notes on the pod — who is holding the deep end, how the calf is surfacing, and when the pool was last turned over.
+              </p>
+              <a href="animals.html" class="habitats-pill-btn">
+                <span>ALL ANIMALS</span>
+                <span class="habitats-pill-icon" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="fn-collage-card fn-card-side">
+              <img src="img/habitat-mist-crane.jpeg" alt="Shallow water in morning mist" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <div class="habitats-three-grid">
+          <article class="h-grid-card">
+            <div class="h-grid-img">
+              <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in water" loading="lazy" decoding="async">
+            </div>
+            <span class="h-grid-meta">01 — PHOTO STUDY</span>
+            <h4 class="h-grid-title">A tonne and a half, afloat</h4>
+            <a href="habitats.html" class="h-grid-link">VIEW THE STUDY <span>→</span></a>
+          </article>
+
+          <article class="h-grid-card">
+            <div class="h-grid-img">
+              <img src="img/habitat-river-crocodile.jpeg" alt="River bank" loading="lazy" decoding="async">
+            </div>
+            <span class="h-grid-meta">02 — BLOOD SWEAT</span>
+            <h4 class="h-grid-title">The red is sunscreen</h4>
+            <a href="habitats.html" class="h-grid-link">READ THE NOTE <span>→</span></a>
+          </article>
+
+          <article class="h-grid-card">
+            <div class="h-grid-img">
+              <img src="img/habitat-mist-crane.jpeg" alt="Shallow water in mist" loading="lazy" decoding="async">
+            </div>
+            <span class="h-grid-meta">03 — RANGE</span>
+            <h4 class="h-grid-title">Water that no longer stays</h4>
+            <a href="conservation.html" class="h-grid-link">CONSERVATION FILE <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="conservation-section" id="conservation">
+    <div class="conservation-split">
+      <div class="conservation-media">
+        <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in the Giza Zoo pool" class="conservation-img" loading="lazy" decoding="async">
+      </div>
+
+      <div class="conservation-panel">
+        <div class="conservation-inner">
+          <span class="conservation-eyebrow">(03) CONSERVATION</span>
+
+          <h2 class="conservation-title">
+            <span class="c-line"><span class="c-line-inner">PROTECT WHAT</span></span>
+            <span class="c-line"><span class="c-line-inner">REMAINS</span></span>
+          </h2>
+
+          <p class="conservation-desc">
+            Hippo numbers have fallen by up to a fifth in two decades as rivers dry and grazing is taken for farmland. Our pod is managed to regional studbook advice and water is tested daily.
+          </p>
+
+          <a href="conservation.html" class="conservation-link">
+            <span class="conservation-link-text">OUR CONSERVATION WORK</span>
+            <span class="conservation-plus" aria-hidden="true">+</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="visit">
+    <div class="ft-wrap">
+      <div class="ft-top">
+        <span class="ft-eyebrow">(05) VISIT THE GARDEN</span>
+        <p class="ft-copy-note">© 2026 GIZA ZOO — CONCEPT PROTOTYPE · PHOTOS VIA UNSPLASH</p>
+      </div>
+
+      <div class="ft-hero-row">
+        <h2 class="ft-headline">
+          <span class="ft-line"><span class="ft-line-inner">COME SLOWLY.</span></span>
+          <span class="ft-line"><span class="ft-line-inner">STAY LONG.</span></span>
+        </h2>
+
+        <div class="ft-visit-box">
+          <p class="ft-visit-text">
+            Giza, on the west bank of the Nile. The garden is being renovated in stages — please check opening times before you travel.
+          </p>
+          <a href="contact.html" class="ft-plan-link">
+            <span>PLAN YOUR VISIT</span>
+            <span class="ft-plan-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ft-cols">
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPLORE</h3>
+          <ul class="ft-list">
+            <li><a href="animals.html">Animals</a></li>
+            <li><a href="habitats.html">Habitats & VR</a></li>
+            <li><a href="conservation.html">Conservation</a></li>
+            <li><a href="#archive">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPERIENCES</h3>
+          <ul class="ft-list">
+            <li><a href="giraffe.html">3D Viewer</a></li>
+            <li><a href="animals.html">AR — View in your space</a></li>
+            <li><a href="habitats.html">VR Habitat Tours</a></li>
+            <li><a href="experience.html">Ambient Sound</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">VISIT</h3>
+          <ul class="ft-list">
+            <li><a href="contact.html#hours">Opening hours</a></li>
+            <li><a href="contact.html#directions">Getting here</a></li>
+            <li><a href="contact.html#accessibility">Accessibility</a></li>
+            <li><a href="conservation.html#updates">Renovation updates</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">FOLLOW</h3>
+          <ul class="ft-list">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="contact.html#letters">Letters from the garden</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ft-wordmark-wrap" aria-hidden="true">
+        <div class="ft-wordmark">GIZA ZOO</div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
