@@ -1700,6 +1700,15 @@ document.addEventListener('DOMContentLoaded', () => {
     if (href) window.location.href = href;
   };
 
+  let hasLinks = false;
+  try {
+    const parsed = JSON.parse(host.dataset.residents);
+    hasLinks = Array.isArray(parsed) && parsed.some((r) => r && r.href);
+  } catch (err) {
+    hasLinks = false;
+  }
+  if (!hasLinks) return;
+
   const frame = document.getElementById('resMainFrame');
   if (frame) {
     frame.classList.add('is-linked');
