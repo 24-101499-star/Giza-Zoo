@@ -1713,3 +1713,11 @@ document.addEventListener('DOMContentLoaded', () => {
     meta.addEventListener('click', () => go(frame));
   }
 })();
+
+(() => {
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("a[data-wip]");
+    if (!link) return;
+    e.preventDefault();
+  });
+})();
