@@ -39,9 +39,9 @@
             <li><a href="flamingo.html">Greater Flamingo</a></li>
             <li><a href="hippo.html">Hippopotamus</a></li>
             <li><a href="crocodile.html">Nile Crocodile</a></li>
-            <li><a class="is-soon" aria-disabled="true">Cheetah</a></li>
-            <li><a class="is-soon" aria-disabled="true">White Rhinoceros</a></li>
-            <li><a class="is-soon" aria-disabled="true">Ostrich</a></li>
+            <li><a href="cheetah.html">Cheetah</a></li>
+            <li><a href="rhino.html">White Rhinoceros</a></li>
+            <li><a href="ostrich.html">Ostrich</a></li>
             <li class="dropdown-footer">
               <a class="view-all-link is-soon" aria-disabled="true" data-href="animals.html">
                 VIEW ALL ANIMALS <span class="arrow">→</span>
@@ -75,7 +75,7 @@
     </nav>
   </header>
 
-  <section class="lh-sec" id="lh-sec" data-species="PLAINS ZEBRA" data-sci="EQUUS QUAGGA" data-sub="East savannah range, harem structure & migration tracking." data-bg="img/habitat-savanna-zebra.jpeg" data-model="" data-audio="img/zebra-bark.mp3" data-audio-optional="true" data-badge="360° • BARK • PLAINS ZEBRA •">
+  <section class="lh-sec" id="lh-sec" data-species="PLAINS ZEBRA" data-sci="EQUUS QUAGGA" data-sub="East savannah range, harem structure & migration tracking." data-bg="img/habitat-savanna-zebra.jpeg" data-model="img/zebra.glb" data-audio="img/zebra-bark.mp3" data-audio-optional="true" data-badge="360° • BARK • PLAINS ZEBRA •">
     <img src="img/habitat-savanna-zebra.jpeg" alt="Plains zebra in golden savanna grass" class="lh-bg" id="lh-bg">
     <div class="lh-ov"></div>
 
@@ -108,7 +108,23 @@
     </div>
 
     <div class="lh-3d" id="lh-3d">
-      <img src="img/Rectangle 13.jpeg" alt="Plains zebra standing in open grass" class="lh-photo" id="lh-photo" loading="lazy" decoding="async">
+            <model-viewer
+        id="lh-mv"
+        src="img/zebra.glb"
+        poster="img/Rectangle 13.jpeg"
+        alt="Plains Zebra 3D Model"
+        camera-controls
+        auto-rotate
+        rotation-per-second="22deg"
+        shadow-intensity="0.6"
+        exposure="1"
+        loading="lazy"
+        reveal="auto"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+      >
+        <button type="button" slot="ar-button" class="lh-ar-hide" aria-hidden="true"></button>
+      </model-viewer>
     </div>
 
     <aside class="lh-bot-left" aria-label="Species Metrics">
@@ -120,6 +136,8 @@
         <span class="lh-m-cap">MIGRATION</span>
         <strong class="lh-m-val">500 KM</strong>
       </div>
+
+      <button type="button" class="btn-vr lh-ar-cta is-soon" id="lh-ar-btn" aria-disabled="true">EXPLORE IN AR</button>
     </aside>
 
     <div class="lh-bot-right">

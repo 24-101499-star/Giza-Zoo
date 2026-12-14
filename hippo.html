@@ -39,9 +39,9 @@
             <li><a href="flamingo.html">Greater Flamingo</a></li>
             <li><a href="hippo.html" class="active">Hippopotamus</a></li>
             <li><a href="crocodile.html">Nile Crocodile</a></li>
-            <li><a class="is-soon" aria-disabled="true">Cheetah</a></li>
-            <li><a class="is-soon" aria-disabled="true">White Rhinoceros</a></li>
-            <li><a class="is-soon" aria-disabled="true">Ostrich</a></li>
+            <li><a href="cheetah.html">Cheetah</a></li>
+            <li><a href="rhino.html">White Rhinoceros</a></li>
+            <li><a href="ostrich.html">Ostrich</a></li>
             <li class="dropdown-footer">
               <a class="view-all-link is-soon" aria-disabled="true" data-href="animals.html">
                 VIEW ALL ANIMALS <span class="arrow">→</span>
@@ -75,7 +75,7 @@
     </nav>
   </header>
 
-  <section class="lh-sec" id="lh-sec" data-species="HIPPOPOTAMUS" data-sci="HIPPOPOTAMUS AMPHIBIUS" data-sub="Nile river range, pod structure & submerged acoustics." data-bg="img/habitat-wetland-hippo.jpeg" data-model="" data-audio="img/hippo-grunt.mp3" data-audio-optional="true" data-badge="360° • GRUNT • HIPPOPOTAMUS •">
+  <section class="lh-sec" id="lh-sec" data-species="HIPPOPOTAMUS" data-sci="HIPPOPOTAMUS AMPHIBIUS" data-sub="Nile river range, pod structure & submerged acoustics." data-bg="img/habitat-wetland-hippo.jpeg" data-model="img/hippo.glb" data-audio="img/hippo-grunt.mp3" data-audio-optional="true" data-badge="360° • GRUNT • HIPPOPOTAMUS •">
     <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus in calm shallow wetland water" class="lh-bg" id="lh-bg">
     <div class="lh-ov"></div>
 
@@ -108,7 +108,23 @@
     </div>
 
     <div class="lh-3d" id="lh-3d">
-      <img src="img/habitat-wetland-hippo.jpeg" alt="Hippopotamus resting in shallow water" class="lh-photo" id="lh-photo" loading="lazy" decoding="async">
+            <model-viewer
+        id="lh-mv"
+        src="img/hippo.glb"
+        poster="img/habitat-wetland-hippo.jpeg"
+        alt="Hippopotamus 3D Model"
+        camera-controls
+        auto-rotate
+        rotation-per-second="22deg"
+        shadow-intensity="0.6"
+        exposure="1"
+        loading="lazy"
+        reveal="auto"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+      >
+        <button type="button" slot="ar-button" class="lh-ar-hide" aria-hidden="true"></button>
+      </model-viewer>
     </div>
 
     <aside class="lh-bot-left" aria-label="Species Metrics">
@@ -120,6 +136,8 @@
         <span class="lh-m-cap">LAND SPEED</span>
         <strong class="lh-m-val">30 KM/H</strong>
       </div>
+
+      <button type="button" class="btn-vr lh-ar-cta is-soon" id="lh-ar-btn" aria-disabled="true">EXPLORE IN AR</button>
     </aside>
 
     <div class="lh-bot-right">

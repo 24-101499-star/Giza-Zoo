@@ -1301,7 +1301,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let lhArClose = document.getElementById('lh-ar-close');
   let lhArLaunch = document.getElementById('lh-ar-launch');
   let lhArLink = document.getElementById('lh-ar-link');
-  let lhArHref = (lhArLink && lhArLink.getAttribute('href')) || 'https://modelviewer.dev/editor/view/?id=15156781796885254000';
+  let lhArHref = (lhArLink && lhArLink.getAttribute('href')) || '';
   let lhMobileQuery = window.matchMedia('(max-width: 768px)');
   let lhArLastFocus = null;
 
@@ -1315,7 +1315,7 @@ document.addEventListener('DOMContentLoaded', () => {
       lhMv.activateAR();
       return;
     }
-    window.location.href = lhArHref;
+    if (lhArHref) window.location.href = lhArHref;
   }
 
   function lhOpenArModal() {
@@ -1339,10 +1339,17 @@ document.addEventListener('DOMContentLoaded', () => {
     if (lhArLastFocus && lhArLastFocus.focus) lhArLastFocus.focus();
   }
 
+  if (lhMv && lhArBtn && lhArBtn.classList.contains('is-soon')) {
+    lhMv.addEventListener('load', () => {
+      lhArBtn.classList.remove('is-soon');
+      lhArBtn.removeAttribute('aria-disabled');
+    }, { once: true });
+  }
+
   if (lhArBtn) {
     lhArBtn.addEventListener('click', (e) => {
       e.preventDefault();
-      if (lhIsMobile()) {
+      if (lhIsMobile() && lhArHref) {
         window.location.href = lhArHref;
         return;
       }
