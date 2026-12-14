@@ -14,7 +14,7 @@
     <nav class="navbar" aria-label="Main Navigation">
       <a href="index.html" class="brand-logo">GIZA ZOO</a>
 
-      <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+      <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinksList">
         <span></span>
         <span></span>
         <span></span>
@@ -26,12 +26,12 @@
         </li>
 
         <li class="nav-item dropdown nav-anim">
-          <button type="button" class="dropdown-trigger" aria-expanded="false" data-page="animals">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="animalsMenu" data-page="animals">
             Animals
             <span class="chevron" aria-hidden="true">▾</span>
           </button>
-          <ul class="dropdown-menu">
-            <li><a href="animals.html#lion">African Lion</a></li>
+          <ul class="dropdown-menu" id="animalsMenu">
+            <li><a href="lion.html">African Lion</a></li>
             <li><a href="animals.html#giraffe">Reticulated Giraffe</a></li>
             <li><a href="animals.html#elephant">African Elephant</a></li>
             <li><a href="animals.html#zebra">Plains Zebra</a></li>
@@ -152,33 +152,68 @@
     <div class="container">
       <div class="numbers-top">
         <span class="eyebrow numbers-anim">IN NUMBERS</span>
-        <p class="numbers-statement numbers-anim">
-          <span class="line-offset-1">A GARDEN OLDER THAN MOST OF</span><br>
-          <span class="line-offset-2">THE CITY AROUND IT, HOLDING A</span><br>
-          <span class="line-offset-3">COLLECTION THAT STILL GROWS</span><br>
-          <span class="line-offset-4">EVERY SEASON.</span>
+        <p class="numbers-statement numbers-anim" id="numbersStatement">
+          A garden older than most of the city around it, holding a collection that still
+          <em class="ns-grow">grows<span class="ns-grow-line" aria-hidden="true"></span></em>
+          every season.
         </p>
       </div>
 
       <div class="numbers-grid">
-        <div class="number-card">
-          <span class="stat-num" data-target="1891" data-no-comma="true">1891</span>
-          <span class="stat-desc">The year the gates first opened</span>
-        </div>
+        <div class="numbers-panel">
+          <div class="np-head">
+            <h3 class="np-title">A living collection at the heart of the Nile valley</h3>
+            <div class="np-thumb">
+              <img src="img/Habitat Image.jpg" alt="Acacia canopy over the garden walks" loading="lazy" decoding="async">
+            </div>
+          </div>
 
-        <div class="number-card">
-          <span class="stat-num" data-target="112">112</span>
-          <span class="stat-desc">Feddans of historic garden in the heart of Giza</span>
-        </div>
+          <div class="np-body">
+            <p class="np-intro">
+              Giza Zoo keeps a working registry of everything inside its walls — every
+              resident counted on the ground, every tree surveyed, every feddan mapped.
+              The figures are revised at the close of each season, so what you read here
+              is what the keepers and gardeners recorded last.
+            </p>
 
-        <div class="number-card">
-          <span class="stat-num" data-target="186">186</span>
-          <span class="stat-desc">Species in the garden's care</span>
-        </div>
+            <div class="np-rows">
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="1891" data-no-comma="true">1891</span>
+                </span>
+                <span class="stat-desc">The year the gates first opened to the public</span>
+              </div>
 
-        <div class="number-card">
-          <span class="stat-num" data-target="3000" data-suffix="+">3,000+</span>
-          <span class="stat-desc">Historic trees shading the garden</span>
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="112">112</span>
+                  <span class="np-unit">Feddans</span>
+                </span>
+                <span class="stat-desc">Of historic garden in the heart of Giza</span>
+              </div>
+
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="186">186</span>
+                  <span class="np-unit">Species</span>
+                </span>
+                <span class="stat-desc">Currently in the garden's daily care</span>
+              </div>
+
+              <div class="np-row">
+                <span class="np-figure">
+                  <span class="stat-num" data-target="3000" data-suffix="+">3,000+</span>
+                  <span class="np-unit">Trees</span>
+                </span>
+                <span class="stat-desc">Shading the walks, ponds and pavilions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="np-foot">
+            <span>REVISED EACH SEASON</span>
+            <span>30.0254° N, 31.2134° E</span>
+          </div>
         </div>
       </div>
     </div>
