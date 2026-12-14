@@ -3745,3 +3745,29 @@ body.lh-ar-open {
     animation: none;
   }
 }
+.is-soon {
+  cursor: default;
+  opacity: 0.42;
+  pointer-events: none;
+  text-decoration: none;
+}
+
+.dropdown-menu li a.is-soon::after {
+  content: "SOON";
+  margin-left: 8px;
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  opacity: 0.8;
+}
+
+a.btn-vr.is-soon,
+a.story-btn.is-soon,
+a.habitats-pill-btn.is-soon,
+a.conservation-link.is-soon,
+a.h-grid-link.is-soon,
+a.habitats-num-item.is-soon,
+a.ft-plan-link.is-soon,
+a.view-all-link.is-soon {
+  opacity: 0.4;
+}
