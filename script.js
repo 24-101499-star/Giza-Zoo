@@ -1736,3 +1736,305 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
   });
 })();
+gsap.registerPlugin(ScrollTrigger);
+
+document.addEventListener('DOMContentLoaded', () => {
+  const pills = document.querySelectorAll('.topic-pill');
+  const topicInput = document.getElementById('selectedTopic');
+  const contactForm = document.getElementById('contactForm');
+  const feedback = document.getElementById('formFeedback');
+
+  pills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      topicInput.value = pill.dataset.topic;
+      gsap.fromTo(pill, { scale: 0.94 }, { scale: 1, duration: 0.28, ease: 'back.out(2)' });
+    });
+  });
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+      feedback.textContent = `Thank you — your ${topicInput.value.toLowerCase()} inquiry has been received.`;
+      gsap.fromTo(feedback, { y: 8, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power2.out' });
+      contactForm.reset();
+      pills.forEach((p, idx) => p.classList.toggle('active', idx === 0));
+      topicInput.value = 'General Visit';
+    });
+  }
+
+  const introTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+  introTl
+    .from('.c-line-h', { scaleX: 0, duration: 0.75, ease: 'power2.inOut' })
+    .from('.c-crosshair', { opacity: 0, scale: 0.5, duration: 0.4, stagger: 0.1 }, '-=0.45')
+    .from('.contact-eyebrow', { y: 14, opacity: 0, duration: 0.55 }, '-=0.35')
+    .from('.contact-main-title .line-inner', { yPercent: 105, duration: 0.8, stagger: 0.12 }, '-=0.4')
+    .from('.contact-lead', { y: 16, opacity: 0, duration: 0.6 }, '-=0.45')
+    .from('.contact-form-col', { y: 28, opacity: 0, duration: 0.75 }, '-=0.65');
+
+  gsap.from('.contact-meta-row', {
+    y: 18,
+    opacity: 0,
+    duration: 0.55,
+    stagger: 0.1,
+    ease: 'power2.out',
+    scrollTrigger: {
+      trigger: '.contact-details-grid',
+      start: 'top 86%',
+      once: true
+    }
+  });
+
+  gsap.from('.contact-photo-card', {
+    y: 22,
+    opacity: 0,
+    duration: 0.65,
+    ease: 'power2.out',
+    scrollTrigger: {
+      trigger: '.contact-details-grid',
+      start: 'top 86%',
+      once: true
+    }
+  });
+
+  gsap.to('.contact-photo-frame img', {
+    yPercent: 6,
+    ease: 'none',
+    scrollTrigger: {
+      trigger: '.contact-photo-frame',
+      start: 'top bottom',
+      end: 'bottom top',
+      scrub: true
+    }
+  });
+});
+(() => {
+  const page = document.querySelector('.ct-page');
+  if (!page) return;
+
+  const hours = document.getElementById('ctHours');
+  if (hours) {
+    const today = new Date().getDay();
+    const row = hours.querySelector('[data-day="' + today + '"]');
+    if (row) row.classList.add('is-today');
+  }
+
+  const softNote = (el, text) => {
+    if (!el) return;
+    el.textContent = text;
+    if (!window.gsap) return;
+    gsap.fromTo(el, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' });
+  };
+
+  const form = document.getElementById('ctForm');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const note = document.getElementById('ctNote');
+      const name = document.getElementById('ctName');
+      const email = document.getElementById('ctEmail');
+      const message = document.getElementById('ctMessage');
+      const missing = [name, email, message].filter((f) => f && !f.value.trim());
+      if (missing.length) {
+        softNote(note, 'Please fill in your name, email and message.');
+        if (window.gsap) {
+          gsap.fromTo(missing, { x: -5 }, { x: 0, duration: 0.45, ease: 'elastic.out(1, 0.35)', stagger: 0.05 });
+        }
+        if (missing[0] && missing[0].focus) missing[0].focus();
+        return;
+      }
+      softNote(note, 'Nothing was sent — this prototype has no mailbox behind it. Please email hello@gizazoo.example instead.');
+    });
+  }
+
+  const subForm = document.getElementById('ctSubForm');
+  if (subForm) {
+    subForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      softNote(document.getElementById('ctSubNote'), 'Not connected in this prototype — your address was not collected, sent or stored.');
+    });
+  }
+
+  if (!window.gsap) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  const DESKTOP = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
+  const mm = gsap.matchMedia();
+
+  const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  heroTl
+    .from('#ct-hero .ct-eyebrow', { y: 16, opacity: 0, duration: 0.5 })
+    .from('#ct-hero .ct-line-inner', { yPercent: 108, duration: 0.95, stagger: 0.11, ease: 'power4.out' }, '-=0.25')
+    .from('#ct-hero .ct-hero-sub', { y: 18, opacity: 0, duration: 0.6 }, '-=0.55')
+    .from('#ct-hero .ct-chip', { y: 22, opacity: 0, duration: 0.5, stagger: 0.08 }, '-=0.4')
+    .from('#ct-hero .ct-scroll', { opacity: 0, duration: 0.5 }, '-=0.3')
+    .from('#ct-hero .ct-scroll-rule', { scaleX: 0, duration: 0.7, ease: 'power3.inOut' }, '-=0.4');
+
+  gsap.utils.toArray('.ct-page .ct-head').forEach((head) => {
+    gsap.from(head.querySelectorAll('.heading-inner'), {
+      yPercent: 108,
+      duration: 0.8,
+      stagger: 0.1,
+      ease: 'power4.out',
+      scrollTrigger: { trigger: head, start: 'top 86%', once: true }
+    });
+  });
+
+  gsap.utils.toArray('.ct-page .ct-letters-title').forEach((head) => {
+    gsap.from(head.querySelectorAll('.ct-line-inner'), {
+      yPercent: 108,
+      duration: 0.85,
+      stagger: 0.1,
+      ease: 'power4.out',
+      scrollTrigger: { trigger: head, start: 'top 86%', once: true }
+    });
+  });
+
+  gsap.utils.toArray('.ct-page .ct-anim').forEach((el) => {
+    gsap.from(el, {
+      y: 18,
+      opacity: 0,
+      duration: 0.6,
+      ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 92%', once: true }
+    });
+  });
+
+  ScrollTrigger.batch('.ct-chan', {
+    start: 'top 90%',
+    once: true,
+    onEnter: (batch) => gsap.from(batch, {
+      x: -18,
+      opacity: 0,
+      duration: 0.6,
+      ease: 'power3.out',
+      stagger: 0.09
+    })
+  });
+
+  ScrollTrigger.batch('.ct-field, .ct-submit', {
+    start: 'top 92%',
+    once: true,
+    onEnter: (batch) => gsap.from(batch, {
+      y: 16,
+      opacity: 0,
+      duration: 0.5,
+      ease: 'power3.out',
+      stagger: 0.07
+    })
+  });
+
+  ScrollTrigger.batch('.ct-access-item', {
+    start: 'top 92%',
+    once: true,
+    onEnter: (batch) => gsap.from(batch, {
+      y: 14,
+      opacity: 0,
+      duration: 0.5,
+      ease: 'power3.out',
+      stagger: 0.06
+    })
+  });
+
+  gsap.utils.toArray('.ct-hour-row').forEach((row, i) => {
+    const tl = gsap.timeline({
+      scrollTrigger: { trigger: row, start: 'top 94%', once: true },
+      defaults: { ease: 'power3.out' }
+    });
+    tl.from(row.querySelector('.ct-day'), { y: 14, opacity: 0, duration: 0.45 })
+      .from(row.querySelector('.ct-rule'), { scaleX: 0, duration: 0.7, ease: 'power3.inOut' }, '-=0.3')
+      .from(row.querySelector('.ct-time'), { opacity: 0, duration: 0.4 }, '-=0.45');
+    if (row.classList.contains('is-today')) {
+      tl.fromTo(row, { backgroundColor: 'rgba(34, 48, 35, 0.1)' },
+        { backgroundColor: 'rgba(34, 48, 35, 0)', duration: 1.1, ease: 'power2.out' }, '-=0.2');
+    }
+  });
+
+  ScrollTrigger.batch('.ct-dir-card', {
+    start: 'top 90%',
+    once: true,
+    onEnter: (batch) => gsap.from(batch, {
+      y: 30,
+      opacity: 0,
+      duration: 0.7,
+      ease: 'power3.out',
+      stagger: 0.1
+    })
+  });
+
+  mm.add(DESKTOP, () => {
+    const bg = document.getElementById('ctHeroBg');
+    const hero = document.getElementById('ct-hero');
+    if (!bg || !hero) return;
+    const st = gsap.to(bg, {
+      yPercent: 8,
+      ease: 'none',
+      scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true }
+    });
+    return () => st.kill();
+  });
+
+  mm.add(DESKTOP, () => {
+    const cards = gsap.utils.toArray('.ct-dir-card');
+    const handlers = [];
+
+    cards.forEach((card) => {
+      const rotY = gsap.quickTo(card, 'rotationY', { duration: 0.5, ease: 'power3.out' });
+      const rotX = gsap.quickTo(card, 'rotationX', { duration: 0.5, ease: 'power3.out' });
+
+      const onMove = (e) => {
+        const r = card.getBoundingClientRect();
+        rotY(((e.clientX - r.left) / r.width - 0.5) * 9);
+        rotX(((e.clientY - r.top) / r.height - 0.5) * -7);
+      };
+      const onLeave = () => { rotY(0); rotX(0); };
+
+      card.addEventListener('mousemove', onMove);
+      card.addEventListener('mouseleave', onLeave);
+      handlers.push({ card, onMove, onLeave });
+    });
+
+    return () => handlers.forEach((h) => {
+      h.card.removeEventListener('mousemove', h.onMove);
+      h.card.removeEventListener('mouseleave', h.onLeave);
+      gsap.set(h.card, { clearProps: 'transform' });
+    });
+  });
+
+  mm.add(DESKTOP, () => {
+    const buttons = ['ctSubmit', 'ctSubBtn'].map((id) => document.getElementById(id)).filter(Boolean);
+    const handlers = [];
+
+    buttons.forEach((btn) => {
+      const toX = gsap.quickTo(btn, 'x', { duration: 0.45, ease: 'power3.out' });
+      const toY = gsap.quickTo(btn, 'y', { duration: 0.45, ease: 'power3.out' });
+
+      const onMove = (e) => {
+        const r = btn.getBoundingClientRect();
+        toX((e.clientX - (r.left + r.width / 2)) * 0.22);
+        toY((e.clientY - (r.top + r.height / 2)) * 0.3);
+      };
+      const onLeave = () => { toX(0); toY(0); };
+
+      btn.addEventListener('mousemove', onMove);
+      btn.addEventListener('mouseleave', onLeave);
+      handlers.push({ btn, onMove, onLeave });
+    });
+
+    return () => handlers.forEach((h) => {
+      h.btn.removeEventListener('mousemove', h.onMove);
+      h.btn.removeEventListener('mouseleave', h.onLeave);
+      gsap.set(h.btn, { clearProps: 'transform' });
+    });
+  });
+
+  window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
+})();
