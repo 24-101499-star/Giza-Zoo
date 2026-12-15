@@ -382,11 +382,11 @@ document.addEventListener('DOMContentLoaded', () => {
         { name: 'The Whole Pride', tag: '05 — AT DUSK', img: 'img/lion-pride-sunset.jpg' }
       ]
     : [
-        { name: 'Plains Zebra', tag: '02 — EAST SAVANNAH', img: 'img/Rectangle 13.jpeg' },
-        { name: 'Reticulated Giraffe', tag: '03 — ACACIA GROVE', img: 'img/Rectangle 11.jpeg' },
-        { name: 'African Lion', tag: '01 — SAVANNAH PLAINS', img: 'img/Rectangle 10.jpeg' },
-        { name: 'African Elephant', tag: '04 — RIVER BASIN', img: 'img/Rectangle 12.jpeg' },
-        { name: 'Greater Flamingo', tag: '05 — NILE WETLANDS', img: 'img/Rectangle 14.jpeg' }
+        { name: 'Plains Zebra', tag: '02 — EAST SAVANNAH', img: 'assets/animals/zebra/photos/zebra-1.webp' },
+        { name: 'Reticulated Giraffe', tag: '03 — ACACIA GROVE', img: 'assets/animals/giraffe/photos/giraffe-1.webp' },
+        { name: 'African Lion', tag: '01 — SAVANNAH PLAINS', img: 'img/lion-portrait-bw.jpg' },
+        { name: 'African Elephant', tag: '04 — RIVER BASIN', img: 'assets/animals/elephant/photos/elephant-1.webp' },
+        { name: 'Greater Flamingo', tag: '05 — NILE WETLANDS', img: 'assets/animals/flamingo/photos/flamingo-1.webp' }
       ]);
 
   let dockOrder = [0, 1, 2, 3, 4];
