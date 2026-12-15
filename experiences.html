@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giza Zoo — Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="ex-page">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">GIZA ZOO</a>
+
+      <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinksList">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinksList">
+        <li class="nav-anim">
+          <a href="index.html" class="nav-link" data-page="home">Home</a>
+        </li>
+
+        <li class="nav-item dropdown nav-anim">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="animalsMenu" data-page="animals">
+            Animals
+            <span class="chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu" id="animalsMenu">
+            <li><a href="lion.html">African Lion</a></li>
+            <li><a href="giraffe.html">Reticulated Giraffe</a></li>
+            <li><a href="elephant.html">African Elephant</a></li>
+            <li><a href="zebra.html">Plains Zebra</a></li>
+            <li><a href="flamingo.html">Greater Flamingo</a></li>
+            <li><a href="hippo.html">Hippopotamus</a></li>
+            <li><a href="crocodile.html">Nile Crocodile</a></li>
+            <li><a href="cheetah.html">Cheetah</a></li>
+            <li><a href="rhino.html">White Rhinoceros</a></li>
+            <li><a href="ostrich.html">Ostrich</a></li>
+            <li class="dropdown-footer">
+              <a class="view-all-link" href="index.html#residents">
+                VIEW ALL ANIMALS <span class="arrow">→</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link" data-page="about" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link active" data-page="experience" href="experiences.html">Experience</a>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link" data-page="habitats" href="habitats.html">Habitats</a>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link" data-page="contact" href="contact.html">Contact Us</a>
+        </li>
+
+        <li class="mobile-cta-item">
+          <a class="btn-vr" href="experiences.html">VR Experience</a>
+        </li>
+      </ul>
+
+      <a class="btn-vr desktop-cta" href="experiences.html">VR Experience</a>
+    </nav>
+  </header>
+
+
+  <section class="hero" id="ex-hero">
+    <img src="img/xr-visitor-headset.webp" alt="A visitor wearing a VR headset on a shaded terrace inside the garden" fetchpriority="high" decoding="async" class="hero-image">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-grid-lines" aria-hidden="true">
+      <div class="v-line"></div>
+      <div class="h-line">
+        <span class="dot dot-1"></span>
+        <span class="dot dot-2"></span>
+      </div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-left">
+        <p class="hero-subtitle">
+          Three VR routes and ten animals you can turn in your hands,<br>
+          from a garden that has been open since 1891.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <h1 class="hero-title">
+          <span class="line-wrap"><span class="line-inner">EXPERIENCES</span></span>
+        </h1>
+      </div>
+    </div>
+
+    <button type="button" class="scroll-circle-btn" aria-label="Scroll to the XR overview">
+      <svg class="rotating-text" viewBox="0 0 120 120">
+        <defs>
+          <path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+        </defs>
+        <text>
+          <textPath href="#circlePath" startOffset="0%">
+            VR • AR • 3D • SOUND • GIZA ZOO •
+          </textPath>
+        </text>
+      </svg>
+      <span class="scroll-arrow">↓</span>
+    </button>
+  </section>
+
+  <section class="ex-sec ex-overview" id="ex-overview">
+    <span class="ex-ghost" aria-hidden="true">01</span>
+
+    <div class="container">
+      <div class="ex-head ex-head-split">
+        <span class="eyebrow ex-anim">(01) XR OVERVIEW</span>
+        <h2 class="ex-title ex-title-a">
+          <span class="ex-l"><span class="ex-l-in">EIGHTY</span></span>
+          <span class="ex-l"><span class="ex-l-in">FEDDANS,</span></span>
+          <span class="ex-l"><span class="ex-l-in">THREE ROUTES</span></span>
+        </h2>
+        <p class="ex-lead ex-anim">
+          The garden opened on the first of March, 1891 — the oldest zoo in Africa and the Middle East, grown
+          from eighty acres of Khedive Ismail's private gardens into the hundred and twelve feddans you can
+          walk today. Much of it is under scaffolding right now. So we rebuilt the parts you cannot reach yet.
+        </p>
+        <p class="ex-lead ex-lead-b ex-anim">
+          Three guided VR routes cross the garden end to end. Ten animals can be pulled out of their pages,
+          turned, scaled and set down on the floor in front of you. Every sound is off until you ask for it.
+        </p>
+      </div>
+
+      <div class="ex-mode-row">
+        <div class="ex-modes" role="tablist" aria-label="Experience mode">
+          <button type="button" class="ex-mode is-on" data-mode="visitor" role="tab" aria-selected="true" id="exTabVisitor" aria-controls="exModePanel">
+            <span class="ex-mode-dot" aria-hidden="true"></span>
+            Visitor &amp; Story Mode
+          </button>
+          <button type="button" class="ex-mode" data-mode="research" role="tab" aria-selected="false" id="exTabResearch" aria-controls="exModePanel">
+            <span class="ex-mode-dot" aria-hidden="true"></span>
+            Research &amp; Quest Mode
+          </button>
+        </div>
+
+        <div class="ex-mode-panel" id="exModePanel" role="tabpanel" aria-live="polite" tabindex="0">
+          <p class="ex-mode-note"
+             data-note-visitor="Narrated, unhurried, built for a first visit. Each route runs as a story — where you are standing, who lives there, what the keepers are watching for this season. Nothing to configure; press start and walk."
+             data-note-research="Measurements first. The same routes stripped of narration and loaded with field data: enclosure dimensions, water depth and turnover, canopy cover, studbook notes, and the raw Meta Quest spatial capture behind each walkthrough.">Narrated, unhurried, built for a first visit. Each route runs as a story — where you are standing, who lives there, what the keepers are watching for this season. Nothing to configure; press start and walk.</p>
+        </div>
+      </div>
+
+      <div class="ex-metrics">
+        <div class="ex-metric">
+          <span class="ex-metric-n"><span class="ex-count" data-visitor="3" data-research="3">0</span></span>
+          <span class="ex-metric-k" data-k-visitor="GUIDED VR ROUTES" data-k-research="SPATIAL CAPTURES">GUIDED VR ROUTES</span>
+          <span class="ex-metric-d" data-d-visitor="Savannah, Nile basin, shaded canopy." data-d-research="Each one scanned on a Meta Quest rig.">Savannah, Nile basin, shaded canopy.</span>
+        </div>
+
+        <div class="ex-metric">
+          <span class="ex-metric-n"><span class="ex-count" data-visitor="10" data-research="10">0</span></span>
+          <span class="ex-metric-k" data-k-visitor="AR PREVIEWS" data-k-research="3D MODELS &amp; CALLS">AR PREVIEWS</span>
+          <span class="ex-metric-d" data-d-visitor="Set an animal down in your own room." data-d-research="Ten GLB meshes, ten archived calls.">Set an animal down in your own room.</span>
+        </div>
+
+        <div class="ex-metric">
+          <span class="ex-metric-n"><span class="ex-count" data-visitor="186" data-research="112">0</span></span>
+          <span class="ex-metric-k" data-k-visitor="SPECIES IN THE GARDEN" data-k-research="FEDDANS OF GROUND">SPECIES IN THE GARDEN</span>
+          <span class="ex-metric-d" data-d-visitor="Roughly — the count moves with every season." data-d-research="Grown from the original eighty acres.">Roughly — the count moves with every season.</span>
+        </div>
+
+        <div class="ex-metric">
+          <span class="ex-metric-n"><span class="ex-count" data-visitor="3000" data-research="1891" data-plain-research="true">0</span></span>
+          <span class="ex-metric-k" data-k-visitor="HISTORIC TREES" data-k-research="OPENED, 1 MARCH">HISTORIC TREES</span>
+          <span class="ex-metric-d" data-d-visitor="Banyan, ficus and royal palm, most older than the zoo." data-d-research="The oldest zoo in Africa and the Middle East.">Banyan, ficus and royal palm, most older than the zoo.</span>
+        </div>
+      </div>
+
+      <div class="ex-bars">
+        <div class="ex-bar" data-pct="100">
+          <div class="ex-bar-head">
+            <span class="ex-bar-name">Routes rebuilt in VR</span>
+            <span class="ex-bar-note">3 of 3</span>
+          </div>
+          <div class="ex-bar-track"><span class="ex-bar-fill"></span></div>
+        </div>
+
+        <div class="ex-bar" data-pct="100">
+          <div class="ex-bar-head">
+            <span class="ex-bar-name">Animals modelled for AR</span>
+            <span class="ex-bar-note">10 of 10</span>
+          </div>
+          <div class="ex-bar-track"><span class="ex-bar-fill"></span></div>
+        </div>
+
+        <div class="ex-bar" data-pct="64">
+          <div class="ex-bar-head">
+            <span class="ex-bar-name">Garden reopened after renovation</span>
+            <span class="ex-bar-note">In stages</span>
+          </div>
+          <div class="ex-bar-track"><span class="ex-bar-fill"></span></div>
+        </div>
+      </div>
+
+      <nav class="ex-routes" aria-label="The three VR routes">
+        <span class="ex-routes-k">THE THREE ROUTES — JUMP TO ONE</span>
+        <div class="ex-routes-grid">
+          <a class="ex-route-btn" href="#ex-vr-01">
+            <span class="ex-route-n">ROUTE 01</span>
+            <span class="ex-route-t">Savannah &amp; the Pride</span>
+            <span class="ex-route-m">360° · 11 min · seated</span>
+            <span class="ex-route-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-route-btn" href="#ex-vr-02">
+            <span class="ex-route-n">ROUTE 02</span>
+            <span class="ex-route-t">Nile Basin &amp; Wetlands</span>
+            <span class="ex-route-m">4 stops · 9 min · seated</span>
+            <span class="ex-route-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-route-btn" href="#ex-vr-03">
+            <span class="ex-route-n">ROUTE 03</span>
+            <span class="ex-route-t">Shaded Canopy</span>
+            <span class="ex-route-m">1,100 m · 14 min · room-scale</span>
+            <span class="ex-route-a" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </section>
+
+  <section class="ex-sec ex-vr1" id="ex-vr-01">
+    <span class="ex-ghost ex-ghost-right" aria-hidden="true">02</span>
+
+    <div class="container">
+      <div class="ex-r1-grid">
+        <div class="ex-r1-copy">
+          <span class="eyebrow ex-anim">(02) VR ROUTE 01 · 360°</span>
+          <h2 class="ex-title ex-title-b">
+            <span class="ex-l"><span class="ex-l-in">SAVANNAH</span></span>
+            <span class="ex-l"><span class="ex-l-in">&amp; THE PRIDE</span></span>
+          </h2>
+          <p class="ex-body ex-anim">
+            You start on the dry ground at the western fence, early, before the heat settles. The route holds you
+            still and lets you turn: a full three hundred and sixty degrees of open grass, acacia thrown across it
+            in flat dark shapes, the city wall somewhere behind the trees. Eleven minutes end to end.
+          </p>
+
+          <dl class="ex-do">
+            <div class="ex-do-item">
+              <dt>What you do</dt>
+              <dd>Turn freely through the full circle. Hold your gaze on an animal to pull up its file. Tap the ear icon for the keeper's commentary — it stays silent until you do.</dd>
+            </div>
+            <div class="ex-do-item">
+              <dt>What you see</dt>
+              <dd>Open plains cut by worn paths, acacia cover at the margins, a male lion lying out of the sun, giraffe browsing the high branches, zebra moving as one body across the middle distance.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="ex-media ex-r1-main" data-ratio="wide" data-reveal="wipe-left">
+          <div class="ex-frame">
+            <img src="img/xr-savannah-ground.webp" alt="Open dry grassland inside the garden with acacia trees along the far wall" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="ex-cap">THE OPEN GROUND · STARTING POINT</figcaption>
+        </figure>
+
+        <div class="ex-r1-species">
+          <span class="ex-species-k">INSPECT IN AR FROM THIS ROUTE</span>
+          <ul class="ex-species-list">
+            <li><a class="ex-sp" href="lion.html"><span class="ex-sp-n">01</span><span class="ex-sp-t">African Lion</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="ex-sp" href="giraffe.html"><span class="ex-sp-n">02</span><span class="ex-sp-t">Reticulated Giraffe</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="ex-sp" href="zebra.html"><span class="ex-sp-n">03</span><span class="ex-sp-t">Plains Zebra</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a></li>
+          </ul>
+        </div>
+
+        <figure class="ex-media ex-r1-sub" data-ratio="wide" data-reveal="wipe-right">
+          <div class="ex-frame">
+            <img src="img/xr-savannah-lion.webp" alt="A male lion resting in the shade of an acacia on open grassland" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="ex-cap">HOLD YOUR GAZE TO OPEN THE FILE</figcaption>
+        </figure>
+      </div>
+
+        <div class="ex-launch" id="exRoute01">
+          <div class="ex-launch-text">
+            <span class="ex-launch-k">ROUTE 01 · 360° · 11 MIN · SEATED</span>
+            <span class="ex-launch-t">Savannah &amp; the Pride</span>
+            <span class="ex-launch-note">The route opens in the habitat file while the viewer is being built.</span>
+          </div>
+          <a class="ex-launch-btn" href="habitats.html#hb-savannah" data-route="savannah">
+            <span>ENTER THIS ROUTE</span>
+            <span class="ex-launch-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+    </div>
+  </section>
+
+  <section class="ex-sec ex-vr2" id="ex-vr-02">
+    <span class="ex-ghost" aria-hidden="true">03</span>
+
+    <figure class="ex-band" data-reveal="curtain">
+      <div class="ex-frame ex-band-frame">
+        <img src="img/xr-wetland-flamingos.webp" alt="Greater flamingos wading through shallow water between papyrus banks at first light" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="ex-band-cap">
+        <span class="eyebrow">(03) VR ROUTE 02 · WATER</span>
+        <h2 class="ex-title ex-title-c ex-title-light">
+          <span class="ex-l"><span class="ex-l-in">NILE BASIN</span></span>
+          <span class="ex-l"><span class="ex-l-in">&amp; THE WETLANDS</span></span>
+        </h2>
+      </figcaption>
+    </figure>
+
+    <div class="container">
+      <div class="ex-r2-grid">
+        <div class="ex-r2-copy">
+          <p class="ex-body ex-anim">
+            The second route puts you low — about a metre above the waterline, which is roughly where a heron
+            stands. Papyrus closes over your shoulders on the left. The channel opens on the right. You move
+            along the bank in four fixed stops rather than walking freely, because the real path here is narrow
+            and the birds do not like to be crowded.
+          </p>
+
+          <dl class="ex-do ex-do-row">
+            <div class="ex-do-item">
+              <dt>What you do</dt>
+              <dd>Step between four bank positions. Look down into the shallows to read depth and turnover figures. Unmute to hear the reed beds — wind, water, and the flamingos' low running conversation.</dd>
+            </div>
+            <div class="ex-do-item">
+              <dt>What you see</dt>
+              <dd>Shallow margins at twenty centimetres grading to two and a half metres mid-channel, papyrus and phragmites along the edge, hippos half-submerged, a Nile crocodile motionless on the far bank, flamingos working the shallows in a loose line.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="ex-media ex-r2-side" data-ratio="wide" data-reveal="curtain-up">
+          <div class="ex-frame">
+            <img src="img/xr-wetland-bridge.webp" alt="A stone footbridge arching over still water between palms at sunset" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="ex-cap">STOP THREE · THE OLD CROSSING</figcaption>
+        </figure>
+
+        <div class="ex-r2-species">
+          <span class="ex-species-k">INSPECT IN AR FROM THIS ROUTE</span>
+          <ul class="ex-species-row">
+            <li><a class="ex-sp ex-sp-wide" href="hippo.html"><span class="ex-sp-n">01</span><span class="ex-sp-t">Hippopotamus</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="ex-sp ex-sp-wide" href="crocodile.html"><span class="ex-sp-n">02</span><span class="ex-sp-t">Nile Crocodile</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="ex-sp ex-sp-wide" href="flamingo.html"><span class="ex-sp-n">03</span><span class="ex-sp-t">Greater Flamingo</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+        <div class="ex-launch" id="exRoute02">
+          <div class="ex-launch-text">
+            <span class="ex-launch-k">ROUTE 02 · 4 STOPS · 9 MIN · SEATED</span>
+            <span class="ex-launch-t">Nile Basin &amp; Wetlands</span>
+            <span class="ex-launch-note">The route opens in the habitat file while the viewer is being built.</span>
+          </div>
+          <a class="ex-launch-btn" href="habitats.html#hb-wetlands" data-route="wetlands">
+            <span>ENTER THIS ROUTE</span>
+            <span class="ex-launch-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+    </div>
+  </section>
+
+  <section class="ex-sec ex-vr3" id="ex-vr-03">
+    <span class="ex-ghost ex-ghost-right ex-ghost-deep" aria-hidden="true">04</span>
+
+    <div class="container">
+      <div class="ex-r3-head">
+        <span class="eyebrow ex-anim">(04) VR ROUTE 03 · CANOPY</span>
+        <h2 class="ex-title ex-title-d">
+          <span class="ex-l"><span class="ex-l-in">SHADED</span></span>
+          <span class="ex-l"><span class="ex-l-in">AVENUES,</span></span>
+          <span class="ex-l"><span class="ex-l-in">OLD TREES</span></span>
+        </h2>
+      </div>
+
+      <figure class="ex-media ex-r3-main" data-ratio="wide" data-reveal="settle">
+        <div class="ex-frame">
+          <img src="img/xr-canopy-arch.webp" alt="A shaded avenue under banyan trees leading to an old stone arch" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="ex-cap">THE GRAND AVENUE · WALKABLE IN FULL</figcaption>
+      </figure>
+
+      <div class="ex-r3-grid">
+        <div class="ex-r3-copy">
+          <p class="ex-body ex-anim">
+            This one you walk. The canopy route is the only free-movement tour of the three, because it is the
+            only part of the garden where the ground is flat enough and the sightlines long enough for it to feel
+            right. Three thousand historic trees stand over these avenues — banyan with roots dropped like rope,
+            ficus thickened into walls, royal palms holding the line along the old carriage road. Most of them
+            were planted before there was a zoo here at all.
+          </p>
+
+          <dl class="ex-do">
+            <div class="ex-do-item">
+              <dt>What you do</dt>
+              <dd>Walk the avenue at your own pace on a Meta Quest, or scrub through it seated on a phone. Stop at any tree to read its species, planting decade and girth. Step off the path to the elephant yard at the eastern end.</dd>
+            </div>
+            <div class="ex-do-item">
+              <dt>What you see</dt>
+              <dd>Light falling in bars through the canopy, the 1891 ironwork gates, benches worn smooth along the carriage road, and an African elephant close enough to read the cracks in her skin.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="ex-quest">
+          <span class="ex-quest-k">META QUEST WALKTHROUGH</span>
+          <p class="ex-quest-p">
+            All three routes were captured on a Quest headset walking the real ground, then rebuilt as spatial
+            scenes. On a headset you get room-scale movement and spatial audio. On a phone or laptop the same
+            scene runs as a 360° viewer — fewer degrees of freedom, identical imagery and identical data.
+          </p>
+          <ul class="ex-quest-list">
+            <li><span>Headset</span><span>Room-scale · spatial audio · hand tracking</span></li>
+            <li><span>Phone</span><span>360° drag · AR placement · tap-to-listen</span></li>
+            <li><span>Desktop</span><span>360° drag · 3D inspect · no AR</span></li>
+          </ul>
+          <a class="ex-quest-link" href="about.html#story">
+            <span>READ THE GARDEN'S STORY</span>
+            <span class="ex-quest-arrow" aria-hidden="true">→</span>
+          </a>
+        </aside>
+      </div>
+
+      <figure class="ex-media ex-r3-sub" data-ratio="wide" data-reveal="settle-alt">
+        <div class="ex-frame">
+          <img src="img/xr-canopy-avenue.webp" alt="Sunlight falling through the canopy onto a broad avenue lined with benches" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="ex-cap">FREE MOVEMENT · ELEVEN HUNDRED METRES</figcaption>
+      </figure>
+
+      <div class="ex-r3-links">
+        <a class="ex-sp ex-sp-wide" href="elephant.html"><span class="ex-sp-n">01</span><span class="ex-sp-t">African Elephant</span><span class="ex-sp-m">3D · AR · CALL</span><span class="ex-sp-a" aria-hidden="true">→</span></a>
+        <a class="ex-sp ex-sp-wide" href="habitats.html#hb-forests"><span class="ex-sp-n">02</span><span class="ex-sp-t">Forests &amp; Shaded Groves</span><span class="ex-sp-m">HABITAT FILE</span><span class="ex-sp-a" aria-hidden="true">→</span></a>
+      </div>
+
+        <div class="ex-launch" id="exRoute03">
+          <div class="ex-launch-text">
+            <span class="ex-launch-k">ROUTE 03 · 1,100 M · 14 MIN · ROOM-SCALE</span>
+            <span class="ex-launch-t">Shaded Canopy &amp; Meta Quest</span>
+            <span class="ex-launch-note">The route opens in the habitat file while the viewer is being built.</span>
+          </div>
+          <a class="ex-launch-btn" href="habitats.html#hb-forests" data-route="canopy">
+            <span>ENTER THIS ROUTE</span>
+            <span class="ex-launch-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+    </div>
+  </section>
+
+  <section class="ex-sec ex-lab" id="ex-ar-lab">
+    <span class="ex-ghost" aria-hidden="true">05</span>
+
+    <div class="container">
+      <div class="ex-lab-grid">
+        <div class="ex-lab-side">
+          <span class="eyebrow ex-anim">(05) 3D &amp; AR LAB</span>
+          <h2 class="ex-title ex-title-e">
+            <span class="ex-l"><span class="ex-l-in">TEN ANIMALS,</span></span>
+            <span class="ex-l"><span class="ex-l-in">IN YOUR ROOM</span></span>
+          </h2>
+          <p class="ex-body ex-anim">
+            Every species file carries a model you can take hold of. Drag to rotate, pinch to scale, and on a
+            phone tap <em>View in your space</em> to set the animal down on your own floor at life size — which
+            is the first time most people understand how tall a giraffe actually is.
+          </p>
+
+          <ul class="ex-lab-notes">
+            <li class="ex-anim"><span>01</span><p>Rotate, scale and inspect in 3D on any device.</p></li>
+            <li class="ex-anim"><span>02</span><p>AR placement on phones and tablets — your room, real scale.</p></li>
+            <li class="ex-anim"><span>03</span><p>Conservation status and behaviour notes beside the model.</p></li>
+            <li class="ex-anim"><span>04</span><p>An archived call for each animal. Silent until you press play.</p></li>
+          </ul>
+
+          <figure class="ex-media ex-lab-fig" data-ratio="portrait" data-reveal="settle">
+            <div class="ex-frame">
+              <img src="img/xr-ar-elephant.webp" alt="An African elephant standing among trees, seen close up" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="ex-cap">SCALE IS THE POINT</figcaption>
+          </figure>
+        </div>
+
+        <div class="ex-lab-list">
+          <a class="ex-row" href="lion.html">
+            <span class="ex-row-n">01</span>
+            <span class="ex-row-main"><span class="ex-row-t">African Lion</span><span class="ex-row-s">Panthera leo · Vulnerable</span></span>
+            <span class="ex-row-note">Territorial roar carries five kilometres across open ground.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="giraffe.html">
+            <span class="ex-row-n">02</span>
+            <span class="ex-row-main"><span class="ex-row-t">Reticulated Giraffe</span><span class="ex-row-s">Giraffa reticulata · Endangered</span></span>
+            <span class="ex-row-note">Place it in AR and watch your ceiling lose the argument.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="elephant.html">
+            <span class="ex-row-n">03</span>
+            <span class="ex-row-main"><span class="ex-row-t">African Elephant</span><span class="ex-row-s">Loxodonta africana · Endangered</span></span>
+            <span class="ex-row-note">Low rumbles below human hearing travel for kilometres.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="zebra.html">
+            <span class="ex-row-n">04</span>
+            <span class="ex-row-main"><span class="ex-row-t">Plains Zebra</span><span class="ex-row-s">Equus quagga · Near Threatened</span></span>
+            <span class="ex-row-note">No two stripe patterns in the model set are alike.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="flamingo.html">
+            <span class="ex-row-n">05</span>
+            <span class="ex-row-main"><span class="ex-row-t">Greater Flamingo</span><span class="ex-row-s">Phoenicopterus roseus · Least Concern</span></span>
+            <span class="ex-row-note">Colour comes from diet; the model shows a bird in full season.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="hippo.html">
+            <span class="ex-row-n">06</span>
+            <span class="ex-row-main"><span class="ex-row-t">Hippopotamus</span><span class="ex-row-s">Hippopotamus amphibius · Vulnerable</span></span>
+            <span class="ex-row-note">Rotate underneath to see how much of it the water hides.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="crocodile.html">
+            <span class="ex-row-n">07</span>
+            <span class="ex-row-main"><span class="ex-row-t">Nile Crocodile</span><span class="ex-row-s">Crocodylus niloticus · Least Concern</span></span>
+            <span class="ex-row-note">Scale armour modelled plate by plate along the spine.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="cheetah.html">
+            <span class="ex-row-n">08</span>
+            <span class="ex-row-main"><span class="ex-row-t">Cheetah</span><span class="ex-row-s">Acinonyx jubatus · Vulnerable</span></span>
+            <span class="ex-row-note">Built in a running stance — the spine is the engine.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="rhino.html">
+            <span class="ex-row-n">09</span>
+            <span class="ex-row-main"><span class="ex-row-t">White Rhinoceros</span><span class="ex-row-s">Ceratotherium simum · Near Threatened</span></span>
+            <span class="ex-row-note">Two tonnes of it, standing on your floor, at actual size.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+          <a class="ex-row" href="ostrich.html">
+            <span class="ex-row-n">10</span>
+            <span class="ex-row-main"><span class="ex-row-t">Ostrich</span><span class="ex-row-s">Struthio camelus · Least Concern</span></span>
+            <span class="ex-row-note">The booming call is nothing like what people expect.</span>
+            <span class="ex-row-a" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ex-sec ex-cta" id="ex-cta">
+    <span class="ex-ghost ex-ghost-right" aria-hidden="true">06</span>
+
+    <div class="container">
+      <div class="ex-cta-head">
+        <span class="eyebrow ex-anim">(06) SOUND &amp; VISIT</span>
+        <h2 class="ex-title ex-title-f">
+          <span class="ex-l"><span class="ex-l-in">PUT IT ON.</span></span>
+          <span class="ex-l"><span class="ex-l-in">THEN COME AND SEE.</span></span>
+        </h2>
+      </div>
+
+      <div class="ex-cta-grid">
+        <div class="ex-sound" id="exSound">
+          <span class="ex-sound-k">AMBIENT SOUND · OFF BY DEFAULT</span>
+          <p class="ex-sound-p">
+            Nothing on this site plays sound until you ask it to. Every route, every species file and the sample
+            below all start silent. Turn it on here and listen to the wetland at first light — the same recording
+            that sits on the flamingo file.
+          </p>
+
+          <div class="ex-sound-ctl">
+            <button type="button" class="ex-sound-btn" id="exSoundBtn" aria-pressed="false">
+              <span class="ex-sound-icon" aria-hidden="true">
+                <span class="ex-wave"></span>
+                <span class="ex-wave"></span>
+                <span class="ex-wave"></span>
+                <span class="ex-wave"></span>
+              </span>
+              <span id="exSoundLabel">UNMUTE SAMPLE</span>
+            </button>
+            <span class="ex-sound-state" id="exSoundState" role="status" aria-live="polite">Muted</span>
+          </div>
+
+          <audio id="exAudio" src="assets/animals/flamingo/sound/flamingo.mp3" preload="none" loop muted></audio>
+          <p class="ex-sound-note">Wetland sample · greater flamingo, recorded for the species file.</p>
+        </div>
+
+        <div class="ex-cta-side">
+          <p class="ex-cta-sum">
+            Three routes. Ten animals you can hold. One garden that has been open since 1891 and is being put
+            back together around its visitors. Start anywhere — the files below are the quickest way in.
+          </p>
+
+          <div class="ex-cta-links">
+            <a class="ex-cta-link ex-cta-link-main" href="index.html#residents">
+              <span class="ex-cta-link-k">MEET THE RESIDENTS</span>
+              <span class="ex-cta-link-t">Ten species files, each with a 3D model</span>
+              <span class="ex-cta-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="ex-cta-link" href="habitats.html">
+              <span class="ex-cta-link-k">THE HABITATS</span>
+              <span class="ex-cta-link-t">What the three routes cross</span>
+              <span class="ex-cta-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="ex-cta-link" href="contact.html">
+              <span class="ex-cta-link-k">PLAN A VISIT</span>
+              <span class="ex-cta-link-t">Hours, directions and access</span>
+              <span class="ex-cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="visit">
+    <div class="ft-wrap">
+      <div class="ft-top">
+        <span class="ft-eyebrow">(05) VISIT THE GARDEN</span>
+        <p class="ft-copy-note">© 2026 GIZA ZOO — CONCEPT PROTOTYPE · PHOTOS VIA UNSPLASH</p>
+      </div>
+
+      <div class="ft-hero-row">
+        <h2 class="ft-headline">
+          <span class="ft-line"><span class="ft-line-inner">COME SLOWLY.</span></span>
+          <span class="ft-line"><span class="ft-line-inner">STAY LONG.</span></span>
+        </h2>
+
+        <div class="ft-visit-box">
+          <p class="ft-visit-text">
+            Giza, on the west bank of the Nile. The garden is being renovated in stages — please check opening times before you travel.
+          </p>
+          <a class="ft-plan-link" href="contact.html">
+            <span>PLAN YOUR VISIT</span>
+            <span class="ft-plan-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ft-cols">
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPLORE</h3>
+          <ul class="ft-list">
+            <li><a href="index.html#residents">Animals</a></li>
+            <li><a href="habitats.html">Habitats & VR</a></li>
+            <li><a href="habitats.html#hb-conservation">Conservation</a></li>
+            <li><a href="about.html#story">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPERIENCES</h3>
+          <ul class="ft-list">
+            <li><a href="lion.html">3D Viewer</a></li>
+            <li><a href="experiences.html#ex-ar-lab">AR — View in your space</a></li>
+            <li><a href="habitats.html">VR Habitat Tours</a></li>
+            <li><a href="experiences.html#ex-cta">Ambient Sound</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">VISIT</h3>
+          <ul class="ft-list">
+            <li><a href="contact.html#hours">Opening hours</a></li>
+            <li><a href="contact.html#directions">Getting here</a></li>
+            <li><a href="contact.html#accessibility">Accessibility</a></li>
+            <li><a href="about.html#story">Renovation updates</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">FOLLOW</h3>
+          <ul class="ft-list">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="contact.html#letters">Letters from the garden</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ft-wordmark-wrap" aria-hidden="true">
+        <div class="ft-wordmark">GIZA ZOO</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

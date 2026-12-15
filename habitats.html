@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giza Zoo — Habitats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="hb-page">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">GIZA ZOO</a>
+
+      <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinksList">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinksList">
+        <li class="nav-anim">
+          <a href="index.html" class="nav-link" data-page="home">Home</a>
+        </li>
+
+        <li class="nav-item dropdown nav-anim">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="animalsMenu" data-page="animals">
+            Animals
+            <span class="chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu" id="animalsMenu">
+            <li><a href="lion.html">African Lion</a></li>
+            <li><a href="giraffe.html">Reticulated Giraffe</a></li>
+            <li><a href="elephant.html">African Elephant</a></li>
+            <li><a href="zebra.html">Plains Zebra</a></li>
+            <li><a href="flamingo.html">Greater Flamingo</a></li>
+            <li><a href="hippo.html">Hippopotamus</a></li>
+            <li><a href="crocodile.html">Nile Crocodile</a></li>
+            <li><a href="cheetah.html">Cheetah</a></li>
+            <li><a href="rhino.html">White Rhinoceros</a></li>
+            <li><a href="ostrich.html">Ostrich</a></li>
+            <li class="dropdown-footer">
+              <a class="view-all-link" href="index.html#residents">
+                VIEW ALL ANIMALS <span class="arrow">→</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link" data-page="about" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link" data-page="experience" href="experiences.html">Experience</a>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link active" data-page="habitats" href="habitats.html">Habitats</a>
+        </li>
+
+        <li class="nav-anim">
+          <a class="nav-link" data-page="contact" href="contact.html">Contact Us</a>
+        </li>
+
+        <li class="mobile-cta-item">
+          <a class="btn-vr" href="experiences.html">VR Experience</a>
+        </li>
+      </ul>
+
+      <a class="btn-vr desktop-cta" href="experiences.html">VR Experience</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hb-hero">
+    <img src="assets/animals/crocodile/habitat/crocodile-habitat.webp" alt="A wide lake at the foot of wooded hills, with a crocodile resting low in the water" fetchpriority="high" decoding="async" class="hero-image">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-grid-lines" aria-hidden="true">
+      <div class="v-line"></div>
+      <div class="h-line">
+        <span class="dot dot-1"></span>
+        <span class="dot dot-2"></span>
+      </div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-left">
+        <p class="hero-subtitle">
+          Three living biomes laid over a botanical garden<br>
+          that has been growing here since 1891.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <h1 class="hero-title">
+          <span class="line-wrap"><span class="line-inner">HABITATS</span></span>
+        </h1>
+      </div>
+    </div>
+
+    <button type="button" class="scroll-circle-btn" aria-label="Scroll to the ecological overview">
+      <svg class="rotating-text" viewBox="0 0 120 120">
+        <defs>
+          <path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+        </defs>
+        <text>
+          <textPath href="#circlePath" startOffset="0%">
+            SAVANNAH • WETLAND • GROVE • GIZA ZOO •
+          </textPath>
+        </text>
+      </svg>
+      <span class="scroll-arrow">↓</span>
+    </button>
+  </section>
+
+  <section class="hb-sec hb-overview" id="hb-overview">
+    <span class="hb-ghost" aria-hidden="true">01</span>
+
+    <div class="container">
+      <div class="hb-head hb-head-split">
+        <span class="eyebrow hb-anim">(01) ECOLOGICAL OVERVIEW</span>
+        <h2 class="hb-title hb-title-a">
+          <span class="hb-l"><span class="hb-l-in">HOW THE</span></span>
+          <span class="hb-l"><span class="hb-l-in">GROUND IS</span></span>
+          <span class="hb-l"><span class="hb-l-in">DIVIDED</span></span>
+        </h2>
+        <p class="hb-lead hb-anim">
+          Eighty feddans are read as three biomes rather than a list of enclosures. Each one is managed
+          for its own climate, planting and water, and the boundaries between them follow the garden's
+          original avenues instead of cutting across them.
+        </p>
+      </div>
+
+      <div class="hb-info">
+        <div class="hb-bars">
+          <div class="hb-bar" data-pct="46">
+            <div class="hb-bar-top">
+              <span class="hb-bar-name">Savannah &amp; Grasslands</span>
+              <span class="hb-bar-val"><span class="hb-count" data-to="46">0</span>%</span>
+            </div>
+            <div class="hb-bar-track"><span class="hb-bar-fill"></span></div>
+            <p class="hb-bar-note">Open ground, dry terrain and acacia stands</p>
+          </div>
+
+          <div class="hb-bar" data-pct="29">
+            <div class="hb-bar-top">
+              <span class="hb-bar-name">River Basin &amp; Wetlands</span>
+              <span class="hb-bar-val"><span class="hb-count" data-to="29">0</span>%</span>
+            </div>
+            <div class="hb-bar-track"><span class="hb-bar-fill"></span></div>
+            <p class="hb-bar-note">Shallow edges, reed banks and standing water</p>
+          </div>
+
+          <div class="hb-bar" data-pct="25">
+            <div class="hb-bar-top">
+              <span class="hb-bar-name">Forests &amp; Shaded Groves</span>
+              <span class="hb-bar-val"><span class="hb-count" data-to="25">0</span>%</span>
+            </div>
+            <div class="hb-bar-track"><span class="hb-bar-fill"></span></div>
+            <p class="hb-bar-note">Mature canopy over the historic avenues</p>
+          </div>
+        </div>
+
+        <div class="hb-metrics">
+          <div class="hb-metric">
+            <span class="hb-metric-n"><span class="hb-count" data-to="112">0</span></span>
+            <span class="hb-metric-u">Feddans</span>
+            <span class="hb-metric-d">Of historic garden under daily management</span>
+          </div>
+
+          <div class="hb-metric">
+            <span class="hb-metric-n"><span class="hb-count" data-to="186">0</span></span>
+            <span class="hb-metric-u">Species</span>
+            <span class="hb-metric-d">Housed across the three biomes</span>
+          </div>
+
+          <div class="hb-metric">
+            <span class="hb-metric-n"><span class="hb-count" data-to="3000">0</span><span class="hb-metric-plus">+</span></span>
+            <span class="hb-metric-u">Trees</span>
+            <span class="hb-metric-d">Surveyed, labelled and protected on site</span>
+          </div>
+
+          <div class="hb-metric">
+            <span class="hb-metric-n"><span class="hb-count" data-to="1891">0</span></span>
+            <span class="hb-metric-u">Since</span>
+            <span class="hb-metric-d">The year the grounds opened to the public</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-sec hb-savannah" id="hb-savannah">
+    <span class="hb-ghost hb-ghost-right" aria-hidden="true">02</span>
+
+    <div class="container">
+      <div class="hb-sv-grid">
+        <div class="hb-sv-copy">
+          <span class="eyebrow hb-anim">(02) BIOME ONE</span>
+          <h2 class="hb-title hb-title-b">
+            <span class="hb-l"><span class="hb-l-in">SAVANNAH</span></span>
+            <span class="hb-l"><span class="hb-l-in">&amp; GRASSLANDS</span></span>
+          </h2>
+          <p class="hb-body-text hb-anim">
+            The widest stretch of the garden: open ground, dry terrain and long sightlines, planted with
+            acacia and drought-tolerant grasses that hold their colour through the Cairo summer. Shade is
+            deliberate rather than continuous, so animals choose sun or cover through the day.
+          </p>
+
+          <dl class="hb-facts">
+            <div class="hb-fact">
+              <dt>Climate</dt>
+              <dd>Hot and dry, 18–38°C across the year</dd>
+            </div>
+            <div class="hb-fact">
+              <dt>Flora</dt>
+              <dd>Acacia nilotica, tamarisk, tussock grasses</dd>
+            </div>
+            <div class="hb-fact">
+              <dt>Water</dt>
+              <dd>Managed pans refilled before first light</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hb-media hb-sv-main" data-ratio="wide">
+          <div class="hb-frame">
+            <img src="assets/animals/zebra/habitat/zebra-habitat.webp" alt="Open grassland running back toward low hills" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="hb-cap">THE OPEN GROUND</figcaption>
+        </figure>
+
+        <figure class="hb-media hb-sv-sub" data-ratio="tall">
+          <div class="hb-frame">
+            <img src="img/habitat-savanna-zebra.webp" alt="Plains zebra standing in dry savannah grass" loading="lazy" decoding="async">
+          </div>
+        </figure>
+
+        <div class="hb-species">
+          <span class="hb-species-k">RESIDENTS OF THIS BIOME</span>
+          <ul class="hb-species-list">
+            <li><a class="hb-sp" href="lion.html"><span class="hb-sp-n">01</span><span class="hb-sp-t">African Lion</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="hb-sp" href="zebra.html"><span class="hb-sp-n">02</span><span class="hb-sp-t">Plains Zebra</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="hb-sp" href="giraffe.html"><span class="hb-sp-n">03</span><span class="hb-sp-t">Reticulated Giraffe</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="hb-sp" href="cheetah.html"><span class="hb-sp-n">04</span><span class="hb-sp-t">Cheetah</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+            <li><a class="hb-sp" href="ostrich.html"><span class="hb-sp-n">05</span><span class="hb-sp-t">Ostrich</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-sec hb-wetlands" id="hb-wetlands">
+    <figure class="hb-band">
+      <div class="hb-frame hb-band-frame">
+        <img src="assets/animals/hippo/habitat/hippo-habitat.webp" alt="Still water running between low reed banks" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="hb-band-cap">
+        <span class="eyebrow">(03) BIOME TWO</span>
+        <h2 class="hb-title hb-title-c hb-title-light">
+          <span class="hb-l"><span class="hb-l-in">RIVER BASIN</span></span>
+          <span class="hb-l"><span class="hb-l-in">&amp; WETLANDS</span></span>
+        </h2>
+      </figcaption>
+    </figure>
+
+    <div class="container">
+      <div class="hb-wt-grid">
+        <figure class="hb-media hb-wt-tall" data-ratio="tall">
+          <div class="hb-frame">
+            <img src="img/habitat-river-crocodile.webp" alt="Nile crocodile resting at the water's edge" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="hb-cap">THE RIVER EDGE</figcaption>
+        </figure>
+
+        <div class="hb-wt-copy">
+          <p class="hb-body-text hb-anim">
+            Water is the slowest thing to build and the easiest to get wrong. The wetland runs as a graded
+            edge rather than a pool with a wall: reed beds, shallow margins and deeper channels, so each
+            species finds the depth it needs without being moved there.
+          </p>
+
+          <dl class="hb-facts hb-facts-row">
+            <div class="hb-fact">
+              <dt>Depth range</dt>
+              <dd>0.2 m at the reed line to 2.4 m mid-channel</dd>
+            </div>
+            <div class="hb-fact">
+              <dt>Flora</dt>
+              <dd>Papyrus, phragmites reed, water lily</dd>
+            </div>
+            <div class="hb-fact">
+              <dt>Turnover</dt>
+              <dd>Filtered and recirculated every 36 hours</dd>
+            </div>
+          </dl>
+
+          <div class="hb-species hb-species-tight">
+            <span class="hb-species-k">RESIDENTS OF THIS BIOME</span>
+            <ul class="hb-species-list">
+              <li><a class="hb-sp" href="hippo.html"><span class="hb-sp-n">01</span><span class="hb-sp-t">Hippopotamus</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+              <li><a class="hb-sp" href="crocodile.html"><span class="hb-sp-n">02</span><span class="hb-sp-t">Nile Crocodile</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+              <li><a class="hb-sp" href="flamingo.html"><span class="hb-sp-n">03</span><span class="hb-sp-t">Greater Flamingo</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="hb-media hb-wt-wide" data-ratio="wide">
+          <div class="hb-frame">
+            <img src="assets/animals/flamingo/habitat/flamingo-habitat.webp" alt="Flamingos gathered across a shallow lagoon" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="hb-cap">THE SHALLOW LAGOON</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-sec hb-forests" id="hb-forests">
+    <span class="hb-ghost" aria-hidden="true">04</span>
+
+    <div class="container">
+      <div class="hb-fr-grid">
+        <figure class="hb-media hb-fr-tall" data-ratio="portrait">
+          <div class="hb-frame">
+            <img src="assets/animals/white-rhino/habitat/white-rhino-habitat.webp" alt="Tall trees closing over a quiet clearing" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="hb-cap">UNDER THE CANOPY</figcaption>
+        </figure>
+
+        <div class="hb-fr-copy">
+          <span class="eyebrow hb-anim">(04) BIOME THREE</span>
+          <h2 class="hb-title hb-title-d">
+            <span class="hb-l"><span class="hb-l-in">FORESTS &amp;</span></span>
+            <span class="hb-l"><span class="hb-l-in">SHADED GROVES</span></span>
+          </h2>
+          <p class="hb-body-text hb-anim">
+            The oldest part of the garden. Banyan, ficus and jacaranda were set out along the original
+            avenues in the decades after 1891, and several predate the zoo itself. The canopy drops the
+            ground temperature by several degrees and carries most of the garden's birdlife.
+          </p>
+
+          <dl class="hb-facts">
+            <div class="hb-fact">
+              <dt>Canopy</dt>
+              <dd>Closed cover over roughly a quarter of the grounds</dd>
+            </div>
+            <div class="hb-fact">
+              <dt>Heritage trees</dt>
+              <dd>Surveyed annually, several older than the zoo</dd>
+            </div>
+          </dl>
+
+          <div class="hb-species hb-species-tight">
+            <span class="hb-species-k">RESIDENTS OF THIS BIOME</span>
+            <ul class="hb-species-list">
+              <li><a class="hb-sp" href="elephant.html"><span class="hb-sp-n">01</span><span class="hb-sp-t">African Elephant</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+              <li><a class="hb-sp" href="rhino.html"><span class="hb-sp-n">02</span><span class="hb-sp-t">White Rhinoceros</span><span class="hb-sp-a" aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="hb-media hb-fr-wide" data-ratio="tree">
+          <div class="hb-frame">
+            <img src="img/habitat-image.webp" alt="A mature acacia spreading over the garden walks" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="hb-cap">THE HISTORIC AVENUE</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-sec hb-conservation" id="hb-conservation">
+    <div class="hb-cs-split">
+      <div class="hb-cs-media">
+        <img src="img/habitat-watering-elephant.webp" alt="Elephants gathered at a managed watering pan" class="hb-cs-img" loading="lazy" decoding="async">
+      </div>
+
+      <div class="hb-cs-panel">
+        <div class="hb-cs-inner">
+          <span class="hb-ghost hb-ghost-panel" aria-hidden="true">05</span>
+
+          <span class="hb-cs-eyebrow">(05) CARE &amp; ENRICHMENT</span>
+          <h2 class="hb-title hb-title-e hb-title-light">
+            <span class="hb-l"><span class="hb-l-in">A HABITAT IS</span></span>
+            <span class="hb-l"><span class="hb-l-in">A PIECE OF</span></span>
+            <span class="hb-l"><span class="hb-l-in">EQUIPMENT</span></span>
+          </h2>
+          <p class="hb-cs-desc">
+            Every enclosure is judged on what it lets an animal do, not on how it looks from the path.
+            These are the standards each biome is built and rebuilt against.
+          </p>
+
+          <ul class="hb-cs-list">
+            <li class="hb-cs-item">
+              <span class="hb-cs-n">01</span>
+              <div class="hb-cs-body">
+                <h3 class="hb-cs-t">Choice before comfort</h3>
+                <p class="hb-cs-p">Sun, deep shade, water and a retreat out of public sight — available at the same time, so the animal decides.</p>
+              </div>
+            </li>
+            <li class="hb-cs-item">
+              <span class="hb-cs-n">02</span>
+              <div class="hb-cs-body">
+                <h3 class="hb-cs-t">Enrichment on rotation</h3>
+                <p class="hb-cs-p">Scent trails, scatter feeds, browse and substrate changed on a schedule the residents cannot learn to predict.</p>
+              </div>
+            </li>
+            <li class="hb-cs-item">
+              <span class="hb-cs-n">03</span>
+              <div class="hb-cs-body">
+                <h3 class="hb-cs-t">Daily welfare checks</h3>
+                <p class="hb-cs-p">Keepers log body condition, movement and behaviour each morning; the vet team reviews the record weekly.</p>
+              </div>
+            </li>
+            <li class="hb-cs-item">
+              <span class="hb-cs-n">04</span>
+              <div class="hb-cs-body">
+                <h3 class="hb-cs-t">Biodiversity beyond the fence</h3>
+                <p class="hb-cs-p">The planting carries wild birds, pollinators and reptiles that were never collected — and those are counted too.</p>
+              </div>
+            </li>
+          </ul>
+
+          <figure class="hb-cs-figure">
+            <div class="hb-frame">
+              <img src="img/Conservation Image.webp" alt="Young elephant calf standing beside an adult" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="hb-cs-cap">BORN IN THE GARDEN</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-sec hb-visit" id="hb-visit-cta">
+    <span class="hb-ghost hb-ghost-right" aria-hidden="true">06</span>
+
+    <div class="container">
+      <div class="hb-vs-head">
+        <span class="eyebrow hb-anim">(06) EXPLORE</span>
+        <h2 class="hb-title hb-title-f">
+          <span class="hb-l"><span class="hb-l-in">WALK IT,</span></span>
+          <span class="hb-l"><span class="hb-l-in">OR START HERE</span></span>
+        </h2>
+        <p class="hb-lead hb-anim">
+          Each biome has its own residents, sounds and 3D models. Open a species file, turn the animal in
+          your own space, or come and find it on the ground.
+        </p>
+      </div>
+
+      <div class="hb-vs-grid">
+        <a class="hb-vs-card hb-vs-wide" href="lion.html">
+          <span class="hb-vs-k">SPECIES FILES</span>
+          <h3 class="hb-vs-t">Ten residents, in full</h3>
+          <p class="hb-vs-p">Range maps, acoustics, measurements and a rotatable 3D model on every page.</p>
+          <span class="hb-vs-go"><span>OPEN A SPECIES FILE</span><span class="hb-vs-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="hb-vs-card" href="lion.html#lh-sec">
+          <span class="hb-vs-k">3D &amp; AR</span>
+          <h3 class="hb-vs-t">View it in your room</h3>
+          <p class="hb-vs-p">Launch the model straight from the page on a phone or headset.</p>
+          <span class="hb-vs-go"><span>TRY THE VIEWER</span><span class="hb-vs-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="hb-vs-card" href="about.html#story">
+          <span class="hb-vs-k">THE GARDEN</span>
+          <h3 class="hb-vs-t">How it got here</h3>
+          <p class="hb-vs-p">From khedivial pleasure grounds in 1891 to the renovation running now.</p>
+          <span class="hb-vs-go"><span>READ OUR STORY</span><span class="hb-vs-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="hb-vs-card hb-vs-photo" href="contact.html">
+          <div class="hb-frame hb-vs-frame">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="assets/animals/cheetah/extra/cheetah-wide-1.webp">
+              <img src="assets/animals/cheetah/habitat/cheetah-habitat.webp" alt="Dry grassland under an open sky" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <span class="hb-vs-over">
+            <span class="hb-vs-k hb-vs-k-light">PLAN A VISIT</span>
+            <h3 class="hb-vs-t hb-vs-t-light">Hours, directions, access</h3>
+            <span class="hb-vs-go hb-vs-go-light"><span>CONTACT THE GARDEN</span><span class="hb-vs-arrow" aria-hidden="true">→</span></span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="visit">
+    <div class="ft-wrap">
+      <div class="ft-top">
+        <span class="ft-eyebrow">(05) VISIT THE GARDEN</span>
+        <p class="ft-copy-note">© 2026 GIZA ZOO — CONCEPT PROTOTYPE · PHOTOS VIA UNSPLASH</p>
+      </div>
+
+      <div class="ft-hero-row">
+        <h2 class="ft-headline">
+          <span class="ft-line"><span class="ft-line-inner">COME SLOWLY.</span></span>
+          <span class="ft-line"><span class="ft-line-inner">STAY LONG.</span></span>
+        </h2>
+
+        <div class="ft-visit-box">
+          <p class="ft-visit-text">
+            Giza, on the west bank of the Nile. The garden is being renovated in stages — please check opening times before you travel.
+          </p>
+          <a class="ft-plan-link" href="contact.html">
+            <span>PLAN YOUR VISIT</span>
+            <span class="ft-plan-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ft-cols">
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPLORE</h3>
+          <ul class="ft-list">
+            <li><a href="index.html#residents">Animals</a></li>
+            <li><a href="habitats.html">Habitats & VR</a></li>
+            <li><a href="habitats.html#hb-conservation">Conservation</a></li>
+            <li><a href="about.html#story">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">EXPERIENCES</h3>
+          <ul class="ft-list">
+            <li><a href="lion.html">3D Viewer</a></li>
+            <li><a href="experiences.html#ex-ar-lab">AR — View in your space</a></li>
+            <li><a href="habitats.html">VR Habitat Tours</a></li>
+            <li><a href="experiences.html#ex-cta">Ambient Sound</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">VISIT</h3>
+          <ul class="ft-list">
+            <li><a href="contact.html#hours">Opening hours</a></li>
+            <li><a href="contact.html#directions">Getting here</a></li>
+            <li><a href="contact.html#accessibility">Accessibility</a></li>
+            <li><a href="about.html#story">Renovation updates</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-col-title">FOLLOW</h3>
+          <ul class="ft-list">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="contact.html#letters">Letters from the garden</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ft-wordmark-wrap" aria-hidden="true">
+        <div class="ft-wordmark">GIZA ZOO</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
